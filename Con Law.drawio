@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="5530" dy="1663" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3378" dy="488" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5651,7 +5651,7 @@
             <mxGeometry height="175" width="440" x="1785" y="7045" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Valid use of delegated power Checks&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Must check:&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) Congressional authorization&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) Delegation guidance&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(3) Bicameralism + Presentment&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(4)&amp;nbsp;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 259–281. " id="executive-final-lawmaking">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Valid use of delegated power Checks&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Must check:&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) Congressional authorization&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) Delegation guidance&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(3) Bicameralism + Presentment&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(4) Line-Item veto vs. Delegated Discretion&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 259–281. " id="executive-final-lawmaking">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
             <mxGeometry height="175" width="440" x="4385" y="7045" as="geometry" />
           </mxCell>
@@ -5680,7 +5680,7 @@
         <mxCell id="executive-edge-lawmaking-remedy" edge="1" parent="1" source="executive-final-lawmaking" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="executive-final-remedy" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="executive-edge-remedy-answer" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="executive-final-answer" value="After all triggered checks">
+        <mxCell id="executive-edge-remedy-answer" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="executive-final-answer" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Ebbs and Power&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Identify which zone a President is working in.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 229–232, 265–269. Authority: https://www.law.cornell.edu/supremecourt/text/343/579" link="https://www.law.cornell.edu/supremecourt/text/343/579" id="executive-final-read-statute">
@@ -5957,69 +5957,72 @@
         <mxCell id="executive-edge-line-veto-clintonny" edge="1" parent="1" source="executive-final-line-veto" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-clintonny" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Civil damages against the President?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Official versus private conduct&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Within the “outer perimeter” of official duties: &lt;b&gt;absolute damages immunity&lt;/b&gt;. Alleged wrongfulness does not itself make the act private.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Unofficial conduct has no comparable presidential immunity. Keep this separate from prospective relief.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235–236. Authority: https://www.law.cornell.edu/supremecourt/text/457/731" link="https://www.law.cornell.edu/supremecourt/text/457/731" id="executive-final-civil">
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-15" edge="1" parent="1" source="executive-final-criminal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-trump-us">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-16" edge="1" parent="1" source="executive-final-criminal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="MFAr1PGPKjfXmWyv3Bec-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-17" edge="1" parent="1" source="executive-final-criminal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-privilege">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Classify Action&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Exclusive core power:&lt;/b&gt; absolute immunity.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Other official act:&lt;/b&gt; at least presumptive immunity; government must show prosecution poses no danger of intrusion on executive authority and functions.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Unofficial act:&lt;/b&gt; no presidential immunity.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236–238. Authority: https://www.law.cornell.edu/supremecourt/text/23-939" link="https://www.law.cornell.edu/supremecourt/text/23-939" id="executive-final-criminal">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="200" width="440" x="6185" y="7455" as="geometry" />
+            <mxGeometry height="165" width="345" x="6830" y="7425" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Criminal prosecution of a former President?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Classify the particular act · Trump v. U.S.&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Exclusive core power:&lt;/b&gt; absolute immunity.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Other official act:&lt;/b&gt; at least presumptive immunity; government must show prosecution poses no danger of intrusion on executive authority and functions.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Unofficial act:&lt;/b&gt; no presidential immunity.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236–238. Authority: https://www.law.cornell.edu/supremecourt/text/23-939" link="https://www.law.cornell.edu/supremecourt/text/23-939" id="executive-final-criminal">
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-18" edge="1" parent="1" source="executive-final-privilege" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-us-nixon">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-19" edge="1" parent="1" source="executive-final-privilege" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-vance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-20" edge="1" parent="1" source="executive-final-privilege" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-mazars">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Executive Privileged Communication&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Communication is Qualified. (aka is not absolute)&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236, 238. Authority: https://www.law.cornell.edu/supremecourt/text/418/683" link="https://www.law.cornell.edu/supremecourt/text/418/683" id="executive-final-privilege">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="220" width="440" x="6785" y="7455" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Privileged communication or subpoena?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Confidentiality is qualified, not blanket&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Identify the material, recipient, purpose and need. Presidential communications with close advisers differ from private financial records.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Assess confidentiality, military / diplomatic secrecy, evidentiary need, alternatives and burdens. Different proceedings require different tests.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236, 238. Authority: https://www.law.cornell.edu/supremecourt/text/418/683" link="https://www.law.cornell.edu/supremecourt/text/418/683" id="executive-final-privilege">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="210" width="440" x="7385" y="7455" as="geometry" />
+            <mxGeometry height="115" width="335" x="7240" y="7640" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Declaration or injunction?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Review of legality remains distinct&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Damages immunity does not make an unlawful policy immune from review.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Relief commonly runs against an implementing subordinate. Direct injunctions against the President raise distinct limits; do not assume the damages rule answers this question.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. " id="executive-final-prospective">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="200" width="440" x="7985" y="7455" as="geometry" />
+            <mxGeometry height="200" width="440" x="8190" y="7390" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Official firing: damages immunity&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Nixon v. Fitzgerald (1982)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;An Air Force analyst alleged retaliatory discharge for congressional testimony.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The President had absolute damages immunity because the conduct lay within the outer perimeter of official responsibilities.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235. Authority: https://www.law.cornell.edu/supremecourt/text/457/731" link="https://www.law.cornell.edu/supremecourt/text/457/731" id="executive-final-fitzgerald">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Executive Immunity to Civil Damages&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Nixon v. Fitzgerald (1982)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Within the “&lt;b&gt;outer perimeter&lt;/b&gt;” of official duties: absolute damages immunity&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;An Air Force analyst alleged retaliatory discharge for congressional testimony.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The President had &lt;b&gt;absolute damages immunity&lt;/b&gt; because the conduct lay within the &lt;b&gt;outer perimeter of official responsibilities&lt;/b&gt;.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235. Authority: https://www.law.cornell.edu/supremecourt/text/457/731" link="https://www.law.cornell.edu/supremecourt/text/457/731" id="executive-final-fitzgerald">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="175" width="440" x="6185" y="7865" as="geometry" />
+            <mxGeometry height="145" width="425" x="6040" y="7400" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Pre-office private suit could proceed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Clinton v. Jones (1997)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A federal civil suit concerned alleged private conduct before Clinton became President.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The Constitution did not require delaying the case until he left office. Courts could manage timing and burdens without creating presidential immunity.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235–236. Authority: https://www.law.cornell.edu/supremecourt/text/520/681" link="https://www.law.cornell.edu/supremecourt/text/520/681" id="executive-final-clintonjones">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Pre-office private suit could proceed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Clinton v. Jones (1997)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A federal civil suit concerned alleged private conduct before Clinton became President.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The &lt;b&gt;Constitution did not require delaying the case until he left office&lt;/b&gt;.&amp;nbsp;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235–236. Authority: https://www.law.cornell.edu/supremecourt/text/520/681" link="https://www.law.cornell.edu/supremecourt/text/520/681" id="executive-final-clintonjones">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="185" width="440" x="6185" y="8225" as="geometry" />
+            <mxGeometry height="145" width="385" x="6070" y="7730" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Official-act immunity requires classification&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. United States (2024)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;In the election-interference prosecution, the Court required act-by-act analysis and remanded unresolved classifications.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Discussions with Justice Department officials fell within protected exclusive executive authority. Not every alleged act was held immune.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The government cannot use evidence of immune official acts to prove liability for nonimmune conduct.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236–238. Authority: https://www.law.cornell.edu/supremecourt/text/23-939" link="https://www.law.cornell.edu/supremecourt/text/23-939" id="executive-final-trump-us">
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;act-by-act analysis&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. United States (2024)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;In the election-interference prosecution, the Court required act-by-act analysis and remanded unresolved classifications.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Discussions with Justice Department officials fell within protected exclusive executive authority&lt;/b&gt;. Not every alleged act was held immune.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The government cannot use evidence of immune official acts to prove liability for nonimmune conduct.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236–238. Authority: https://www.law.cornell.edu/supremecourt/text/23-939" link="https://www.law.cornell.edu/supremecourt/text/23-939" id="executive-final-trump-us">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="225" width="440" x="6785" y="8285" as="geometry" />
+            <mxGeometry height="195" width="440" x="6250" y="7230" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;How to distinguish official from private?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Function, context and presidential responsibility&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Courts may not classify conduct by probing motive. Alleged illegality alone does not render an act unofficial.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Do not equate &lt;b&gt;official&lt;/b&gt; with &lt;b&gt;lawful&lt;/b&gt;, or treat the immunity ruling as an affirmative source of power.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 237–238. Authority: https://www.law.cornell.edu/supremecourt/text/23-939" link="https://www.law.cornell.edu/supremecourt/text/23-939" id="executive-final-classify-act">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="190" width="440" x="6785" y="7865" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Sitting President?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;DOJ position · not the Trump holding&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The Justice Department’s longstanding position bars indictment and criminal prosecution while the President is in office.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Distinguish this executive-branch view from a definitive Supreme Court holding. A subpoena is a separate question.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. Authority: https://www.justice.gov/olc/opinion/sitting-president%E2%80%99s-amenability-indictment-and-criminal-prosecution" link="https://www.justice.gov/olc/opinion/sitting-president%E2%80%99s-amenability-indictment-and-criminal-prosecution" id="executive-final-sitting">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="185" width="440" x="6785" y="8645" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;General confidentiality yielded&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Nixon (1974)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A demonstrated, specific need for evidence in a criminal trial outweighed the generalized confidentiality claim over the Watergate tapes.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The privilege was qualified. The Court did not resolve every claim involving military / diplomatic secrets or congressional demands.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 238. Authority: https://www.law.cornell.edu/supremecourt/text/418/683" link="https://www.law.cornell.edu/supremecourt/text/418/683" id="executive-final-us-nixon">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;General confidentiality yielded&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Nixon (1974)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A demonstrated, &lt;b&gt;specific need for evidence&lt;/b&gt; in a criminal trial &lt;b&gt;outweighed&lt;/b&gt; the &lt;b&gt;generalized confidentiality&lt;/b&gt; claim over the Watergate tapes.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Take into account:&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;(1)&amp;nbsp;How sensitive&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;(2)&amp;nbsp;Whose communications - close advisors get more privilege&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;(3)&amp;nbsp;Why is disclosure needed - criminal vs civil carry more weight&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 238. Authority: https://www.law.cornell.edu/supremecourt/text/418/683" link="https://www.law.cornell.edu/supremecourt/text/418/683" id="executive-final-us-nixon">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="195" width="440" x="7385" y="7865" as="geometry" />
+            <mxGeometry height="195" width="440" x="6870" y="7857.5" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Congress sought personal records&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Mazars (2020)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;For legislative subpoenas of presidential personal records, courts must weigh separation-of-powers concerns:&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Other sources; a scope no broader than needed; evidence of the legislative purpose; and burdens on the President.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;No executive-privilege claim was at issue.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. Authority: https://www.law.cornell.edu/supremecourt/text/19-715" link="https://www.law.cornell.edu/supremecourt/text/19-715" id="executive-final-mazars">
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b style=&quot;font-size: 19px;&quot;&gt;Congress seeking&amp;nbsp;&lt;/b&gt;&lt;span style=&quot;text-align: left; font-size: 19px;&quot;&gt;&lt;b&gt;Private Financial Records&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Mazars (2020) (remanded)&amp;nbsp;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;For legislative subpoenas there is a separation of powers limitation that is unique.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress can:&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &amp;nbsp;investigate to understand existing laws,&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) identify problems,&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(3) develop legislation&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress Can Not:&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1)&amp;nbsp;punish someone&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) conduct a criminal trial&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(3) or expose private affairs for exposure’s sake&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. Authority: https://www.law.cornell.edu/supremecourt/text/19-715" link="https://www.law.cornell.edu/supremecourt/text/19-715" id="executive-final-mazars">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="210" width="440" x="7385" y="8245" as="geometry" />
+            <mxGeometry height="327.5" width="270" x="7600" y="7850" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State grand jury could subpoena records&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Vance (2020)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The President had no categorical immunity from a state grand-jury subpoena for private financial records, and no heightened-need standard applied.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Ordinary objections and specific Article II burdens remained available. This did not decide whether a sitting President could be prosecuted.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. Authority: https://www.law.cornell.edu/supremecourt/text/19-635" link="https://www.law.cornell.edu/supremecourt/text/19-635" id="executive-final-vance">
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Private Financial Records&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Vance (2020)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The President had no categorical immunity from a subpoena for private financial records.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236. Authority: https://www.law.cornell.edu/supremecourt/text/19-635" link="https://www.law.cornell.edu/supremecourt/text/19-635" id="executive-final-vance">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="205" width="440" x="7385" y="8645" as="geometry" />
+            <mxGeometry height="115" width="305" x="7180" y="8120" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Can this plaintiff obtain this relief?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Return to the judicial branch above&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Check jurisdiction, standing, timing, reviewability, cause of action and the proper defendant.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Match the remedy to the injury and violation. An adverse ruling may be appealed or stayed; disagreement does not itself cancel a binding unstayed order.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 236; judicial section cross-reference. " id="executive-final-court-check">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="195" width="440" x="7985" y="7865" as="geometry" />
+            <mxGeometry height="195" width="440" x="8545" y="7730" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Independent rights and structural limits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Run every fact-triggered constitutional check&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A valid source of executive power does not erase due process, equal protection or another applicable constitutional prohibition.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Identify who holds the right and whether the act violates it. Then keep &lt;b&gt;illegality, personal liability and available relief&lt;/b&gt; separate.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), Chs. 13–15; source chart final checks. " id="executive-final-rights">
@@ -6027,28 +6030,10 @@
             <mxGeometry height="195" width="440" x="8985" y="7455" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="executive-edge-remedy-civil" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-civil" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="7305" y="7345" />
-              <mxPoint x="6405" y="7345" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-remedy-criminal" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-criminal" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="7305" y="7345" />
-              <mxPoint x="7005" y="7345" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-remedy-privilege" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-privilege" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="7305" y="7345" />
-              <mxPoint x="7605" y="7345" />
-            </Array>
+        <mxCell id="executive-edge-remedy-civil" edge="1" parent="1" source="MFAr1PGPKjfXmWyv3Bec-10" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="executive-final-fitzgerald" value="">
+          <mxGeometry relative="1" x="-0.0533" as="geometry">
+            <Array as="points" />
+            <mxPoint x="6405" y="7455" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="executive-edge-remedy-prospective" edge="1" parent="1" source="executive-final-remedy" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-prospective" value="">
@@ -6056,54 +6041,6 @@
             <Array as="points">
               <mxPoint x="7305" y="7345" />
               <mxPoint x="8205" y="7345" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-civil-fitzgerald" edge="1" parent="1" source="executive-final-civil" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-fitzgerald" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="executive-edge-civil-clintonjones" edge="1" parent="1" source="executive-final-civil" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-clintonjones" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="6065" y="7605" />
-              <mxPoint x="6065" y="8145" />
-              <mxPoint x="6405" y="8145" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-criminal-classify-act" edge="1" parent="1" source="executive-final-criminal" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-classify-act" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="executive-edge-classify-act-trump-us" edge="1" parent="1" source="executive-final-classify-act" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-trump-us" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="executive-edge-criminal-sitting" edge="1" parent="1" source="executive-final-criminal" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-sitting" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="6675" y="7620" />
-              <mxPoint x="6675" y="8565" />
-              <mxPoint x="7005" y="8565" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-privilege-us-nixon" edge="1" parent="1" source="executive-final-privilege" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-us-nixon" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="executive-edge-privilege-mazars" edge="1" parent="1" source="executive-final-privilege" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-mazars" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="7315" y="7612.5" />
-              <mxPoint x="7315" y="8165" />
-              <mxPoint x="7605" y="8165" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-privilege-vance" edge="1" parent="1" source="executive-final-privilege" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-vance" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="7315" y="7612.5" />
-              <mxPoint x="7315" y="8565" />
-              <mxPoint x="7605" y="8565" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -7085,6 +7022,14 @@
         <mxCell id="nixon-edge-take-care-case" edge="1" parent="1" source="v5fdGlirQn1-idS4uWYH-13" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="nixon-final-take-care-case" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-13" edge="1" parent="1" source="MFAr1PGPKjfXmWyv3Bec-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-clintonjones">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Immunity&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 235–238. " id="MFAr1PGPKjfXmWyv3Bec-10">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
+            <mxGeometry height="60" width="240" x="6620" y="7950" as="geometry" />
+          </mxCell>
+        </object>
       </root>
     </mxGraphModel>
   </diagram>
