@@ -5794,8 +5794,10 @@
             <mxGeometry height="185" width="440" x="780" y="8310" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="MFAr1PGPKjfXmWyv3Bec-4" edge="1" parent="1" source="executive-final-removal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-president-control">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="MFAr1PGPKjfXmWyv3Bec-4" edge="1" parent="1" source="executive-final-removal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-slaughter">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="3092.3913040000007" y="7770" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="MFAr1PGPKjfXmWyv3Bec-5" edge="1" parent="1" source="executive-final-removal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-inferior-removal">
           <mxGeometry relative="1" as="geometry" />
@@ -5810,14 +5812,9 @@
             <mxGeometry height="190" width="410" x="2060" y="7830" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Principal executive officer protected?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Presidential removal · current rule&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The President generally must be able to remove principal officers exercising executive power.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;A multimember commission is no longer enough to sustain for-cause protection. Apply &lt;b&gt;Slaughter&lt;/b&gt;; do not reuse Humphrey’s Executor as a surviving general exception.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 257; updated primary authority, June 29, 2026. Authority: https://supreme.justia.com/cases/federal/us/609/25-332/" link="https://supreme.justia.com/cases/federal/us/609/25-332/" id="executive-final-president-control">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F7DCC2;fontColor=#151719;strokeColor=#B58A63;" vertex="1">
-            <mxGeometry height="200" width="400" x="3075" y="7770" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;FTC for-cause protection failed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Slaughter (2026)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The Court invalidated the FTC commissioners’ removal protection and &lt;b&gt;overruled Humphrey’s Executor&lt;/b&gt;. Their executive power required presidential accountability.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Its holding does not resolve every inferior-officer, employee or historically distinct office arrangement.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 257; updated primary authority, June 29, 2026. Authority: https://supreme.justia.com/cases/federal/us/609/25-332/" link="https://supreme.justia.com/cases/federal/us/609/25-332/" id="executive-final-slaughter">
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;Principal officer can always be removed&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Slaughter (2026)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The Court invalidated the FTC commissioners’ removal protection. Their executive power required presidential accountability.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 257; updated primary authority, June 29, 2026. Authority: https://supreme.justia.com/cases/federal/us/609/25-332/" link="https://supreme.justia.com/cases/federal/us/609/25-332/" id="executive-final-slaughter">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="200" width="400" x="3140" y="8150" as="geometry" />
+            <mxGeometry height="120" width="380" x="3030" y="7760" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="MFAr1PGPKjfXmWyv3Bec-6" edge="1" parent="1" source="executive-final-inferior-removal" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="executive-final-free-enterprise">
@@ -5877,9 +5874,6 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2310" y="7755" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="executive-edge-president-control-slaughter" edge="1" parent="1" source="executive-final-president-control" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="executive-final-slaughter" value="">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="executive-edge-inferior-removal-morrison" edge="1" parent="1" source="executive-final-inferior-removal" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="executive-final-morrison" value="">
           <mxGeometry relative="1" as="geometry" />
