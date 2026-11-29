@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="3543" dy="586" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="26390" dy="14060" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5504,11 +5504,6 @@
             <mxGeometry height="100" width="375" x="4795" y="4960" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="v5fdGlirQn1-idS4uWYH-3" edge="1" parent="1" source="congress-final-govern" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="5834.411765000001" y="5340" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="v5fdGlirQn1-idS4uWYH-5" edge="1" parent="1" source="congress-final-govern" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="congress-final-alternatives">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -5565,7 +5560,7 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Permissible alternatives&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Regulate private conduct directly&lt;/b&gt; under a valid power; conflicting state law can be preempted.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) Offer States a choice to administer a program &lt;b&gt;or federal officials will. &lt;/b&gt;Cooperative federalism&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(3) Offer &lt;b&gt;noncoercive, valid funding conditions&lt;/b&gt; under Dole / NFIB.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="New York, 505 U.S. at 166–169; Murphy, 584 U.S. at 477–480; Joondeph pp. 211–215." id="congress-final-alternatives">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#CDEBDD;fontColor=#151719;strokeColor=#719D87;" vertex="1">
-            <mxGeometry height="110" width="550" x="6250" y="5885" as="geometry" />
+            <mxGeometry height="110" width="550" x="5300" y="5490" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Equal state sovereignty&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;If Congress singles out States’ governing authority, ask whether &lt;b&gt;current conditions&lt;/b&gt; justify the different treatment.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;Does the geographic coverage sufficiently relate to the problem addressed?&lt;/p&gt;" tooltip="Shelby County, 570 U.S. at 542–557; Joondeph pp. 216–218." id="congress-final-equal">
@@ -5898,7 +5893,7 @@
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Air-quality standard supplied guidance&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Whitman v. American Trucking (2001)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress directed standards “requisite to protect the public health” with an adequate margin of safety. That provided an intelligible principle.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The agency could not cure an unconstitutional delegation by choosing its own limits. Here the statute itself supplied sufficient guidance.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 261–265. Authority: https://www.law.cornell.edu/supremecourt/text/99-1257" link="https://www.law.cornell.edu/supremecourt/text/99-1257" id="executive-final-whitman">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="400" x="4300" y="7670" as="geometry" />
+            <mxGeometry height="150" width="400" x="4300" y="7640" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;One-house deportation veto failed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;INS v. Chadha (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The House attempted to overturn the Attorney General’s suspension of deportation.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;That legislative act &lt;b&gt;needed bicameralism and presentment&lt;/b&gt;. Congress &lt;b&gt;could not evade Article I by labeling it a veto&lt;/b&gt;.&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 270–279. Authority: https://www.law.cornell.edu/supremecourt/text/462/919" link="https://www.law.cornell.edu/supremecourt/text/462/919" id="executive-final-chadha">
