@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="6828" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="6093" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6645,7 +6645,7 @@
         <mxCell id="state-rework-edge-federal-preempt-gate" edge="1" parent="1" source="state-final-federal" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-preempt-gate" value="Check each applicable limit">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-rework-edge-preempt-gate-commerce" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-commerce" value="Check each applicable limit">
+        <mxCell id="state-rework-edge-preempt-gate-commerce" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-commerce" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="state-rework-edge-commerce-outsiders" edge="1" parent="1" source="state-final-commerce" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-outsiders" value="Continue with the other checks">
@@ -6789,103 +6789,68 @@
             <mxGeometry height="120" width="450" x="2090" y="10410" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;5. Does the law discriminate?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Who gets the advantage?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Does it favor &lt;b&gt;in-state economic interests over out-of-state competitors&lt;/b&gt;? Look for a geographic distinction or protectionist purpose.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Greater costs for outside businesses &lt;b&gt;alone&lt;/b&gt; do not establish discrimination.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;YES → 6A: justification test.&lt;/b&gt;&lt;br&gt;&lt;b&gt;NO → 6B: Pike balancing.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 311, 321–323. Textbook framework." id="state-final-classify">
+        <mxCell id="9mXKGndhPmOjMILS_YfL-1" edge="1" parent="1" source="state-final-classify" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-strict">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9mXKGndhPmOjMILS_YfL-2" edge="1" parent="1" source="state-final-classify" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-pike">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;5. Does the law discriminate?&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Favor &lt;b&gt;in-state economic interests over out-of-state competitors&lt;/b&gt;?&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 311, 321–323. Textbook framework." id="state-final-classify">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry x="2070" y="11050" width="500" height="210" as="geometry" />
+            <mxGeometry height="110" width="410" x="2070" y="11050" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Can&#39;t extend participation exemption to other markets.&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;South-Central Timber v. Wunnicke (1984)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Alaska required buyers of state timber to process it within Alaska before export.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The Court treated the processing requirement as downstream regulation.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 309–338. Solid arrows: analysis; dashed arrows: case illustrations." link="https://www.law.cornell.edu/supremecourt/text/467/82" id="state-final-timber">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
             <mxGeometry height="160" width="430" x="2630" y="10420" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;6A. Discriminatory: can the State justify it?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;State must prove BOTH requirements&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) A legitimate, nonprotectionist objective.&lt;/b&gt;&lt;br&gt;Helping local businesses beat outside competitors does not qualify.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(2) No practicable, nondiscriminatory alternative&lt;/b&gt; that would adequately achieve that objective.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Both proved:&lt;/b&gt; survives this test → 7.&lt;br&gt;&lt;b&gt;Either fails:&lt;/b&gt; unconstitutional.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 315–320. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/477/131" id="state-final-strict">
+        <mxCell id="9mXKGndhPmOjMILS_YfL-3" edge="1" parent="1" source="state-final-strict" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-maine">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9mXKGndhPmOjMILS_YfL-4" edge="1" parent="1" source="state-final-strict" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-bacchus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Yes Discriminatory: can the State justify it?&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) A legitimate, nonprotectionist objective.&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(2) No practicable, nondiscriminatory alternative&lt;/b&gt; that would adequately achieve that&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 315–320. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/477/131" id="state-final-strict">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry x="1470" y="11450" width="500" height="240" as="geometry" />
+            <mxGeometry height="130" width="380" x="1560" y="11250" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;6B. Nondiscriminatory: undue burden?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Pike balancing&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Is the burden on interstate commerce &lt;b&gt;clearly excessive&lt;/b&gt; compared with the law’s putative local benefits?&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;YES:&lt;/b&gt; unconstitutional.&lt;br&gt;&lt;b&gt;NO:&lt;/b&gt; survives this test → 7.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Use this branch only when the law is nondiscriminatory. A costly law does not automatically fail.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 327–330. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/397/137" id="state-final-pike">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry x="2670" y="11450" width="500" height="220" as="geometry" />
+            <mxGeometry height="220" width="500" x="2400" y="11390" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Geographic origin&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Philadelphia v. New Jersey&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;New Jersey banned imported garbage while accepting materially identical local garbage.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) Legitimate objective:&lt;/b&gt; protecting the environment.&lt;br&gt;&lt;b&gt;(2) Failed:&lt;/b&gt; it could limit total garbage disposal without distinguishing its origin.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Invalid:&lt;/b&gt; environmental goals did not justify discriminatory means.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 311–315. Opinion excerpt." link="https://www.law.cornell.edu/supremecourt/text/437/617" id="state-final-philly">
+        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Geographic origin&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Philadelphia v. New Jersey&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;New Jersey banned imported garbage while accepting materially identical local garbage.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) Legitimate objective:&lt;/b&gt; protecting the environment.&lt;br&gt;&lt;b&gt;(2) Failed:&lt;/b&gt; it could limit total garbage disposal without distinguishing its origin.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 311–315. Opinion excerpt." link="https://www.law.cornell.edu/supremecourt/text/437/617" id="state-final-philly">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="1470" y="11750" width="500" height="220" as="geometry" />
+            <mxGeometry height="160" width="370" x="1730" y="11500" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        
-        
-        
-        
-        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Import ban allowed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Maine v. Taylor&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Maine’s ban on importing live baitfish survived because:&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) Legitimate objective:&lt;/b&gt; protecting its fish and aquatic environment.&lt;br&gt;&lt;b&gt;(2) No practicable nondiscriminatory alternative:&lt;/b&gt; the fish’s small size and large shipment quantities made adequate inspection impracticable.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Valid:&lt;/b&gt; both requirements satisfied.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 316–317. Note discussion." link="https://www.law.cornell.edu/supremecourt/text/477/131" id="state-final-maine">
+        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Import ban allowed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Maine v. Taylor&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Maine’s ban on importing live baitfish survived because:&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;(1) Legitimate objective:&lt;/b&gt; protecting its fish and aquatic environment.&lt;br&gt;&lt;b&gt;(2) No practicable nondiscriminatory alternative:&lt;/b&gt; the fish’s small size and large shipment quantities made adequate inspection impracticable.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 316–317. Note discussion." link="https://www.law.cornell.edu/supremecourt/text/477/131" id="state-final-maine">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="850" y="11750" width="500" height="210" as="geometry" />
+            <mxGeometry height="160" width="380" x="1460" y="11690" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        
-        
-        
-        
-        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Economic protectionism&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Bacchus Imports v. Dias&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Hawaii gave tax exemptions to certain locally produced liquors to help its local industry.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Protecting struggling local businesses from outside competition is still &lt;b&gt;economic protectionism&lt;/b&gt;. Favoring only some local products still counts.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Invalid:&lt;/b&gt; the protectionist purpose fails requirement (1).&lt;/p&gt;" tooltip="Joondeph (2026), pp. 317–320. Opinion excerpt." link="https://www.law.cornell.edu/supremecourt/text/468/263" id="state-final-bacchus">
+        <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Economic protectionism&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Bacchus Imports v. Dias&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Hawaii gave tax exemptions to certain locally produced liquors to help its local industry.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Protecting &lt;b&gt;struggling local businesses&lt;/b&gt; from outside competition is still &lt;b&gt;economic protectionism&lt;/b&gt;. Favoring only some local products still counts.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 317–320. Opinion excerpt." link="https://www.law.cornell.edu/supremecourt/text/468/263" id="state-final-bacchus">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="850" y="11450" width="500" height="200" as="geometry" />
+            <mxGeometry height="200" width="500" x="1110" y="11480" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Burden outweighed weak safety benefits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Kassel · book discussion&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Iowa’s truck-length limits forced interstate carriers to change equipment or take detours.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;The plurality found substantial interstate burdens and little demonstrated safety benefit. &lt;b&gt;Invalid.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 328–329. Note discussion." link="https://www.law.cornell.edu/supremecourt/text/450/662" id="state-final-kassel">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="3290" y="11450" width="500" height="200" as="geometry" />
+            <mxGeometry height="200" width="500" x="3290" y="11450" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Outside effects alone are insufficient&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;National Pork Producers · book discussion&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;California regulated pork sold in California, affecting farms in other states.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Those outside effects did not automatically invalidate the law. The Court rejected the challenge; &lt;b&gt;Pike remains available&lt;/b&gt;.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 328–332. Note discussion." link="https://www.law.cornell.edu/supremecourt/text/21-468" id="state-final-pork">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="2870" y="12650" width="500" height="210" as="geometry" />
+            <mxGeometry height="210" width="500" x="2870" y="12650" as="geometry" />
           </mxCell>
         </object>
-        
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Neutral rule survived&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Clover Leaf Creamery · book discussion&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Minnesota banned certain plastic milk containers but allowed paperboard.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;The incidental benefit to local paperboard interests did not establish discrimination. The burden was not clearly excessive under Pike.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 322–323. Note discussion." link="https://www.law.cornell.edu/supremecourt/text/449/456" id="state-final-clover">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry x="3290" y="11750" width="500" height="200" as="geometry" />
+            <mxGeometry height="200" width="500" x="3290" y="11750" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        
-        
         <object label="&lt;p style=&quot;text-align: center; margin: 5px 7px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;4. States can favor public&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 5px 7px 0px;&quot;&gt;&lt;i style=&quot;font-size: 14px;&quot;&gt;United Haulers&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Check all three:&lt;br&gt;&lt;b&gt;(1)&lt;/b&gt;&amp;nbsp;favors Public provider;&lt;br&gt;&lt;b&gt;(2)&lt;/b&gt; Traditional governmental function;&lt;br&gt;&lt;b&gt;(3)&lt;/b&gt; All private competitors treated equally, local or out-of-state.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Ordinances required trash delivery to publicly owned facilities and treated all private firms alike.&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 309–338. Solid arrows: analysis; dashed arrows: case illustrations." link="https://www.law.cornell.edu/supremecourt/text/05-1345" id="state-final-public">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="250" width="500" x="2060" y="10680" as="geometry" />
@@ -6893,14 +6858,9 @@
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;7. Does the law reach too far outside the State?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;National Pork Producers&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Direct regulation of transactions with no sufficient state connection:&lt;/b&gt; exceeds territorial authority.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;In-state rule that affects conduct elsewhere:&lt;/b&gt; outside effects alone do not invalidate it.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Example: conditions on pork &lt;b&gt;sold in California&lt;/b&gt; can affect farms elsewhere.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 330–332. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/21-468" id="state-final-outside">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry x="2070" y="12650" width="500" height="210" as="geometry" />
+            <mxGeometry height="210" width="500" x="2070" y="12650" as="geometry" />
           </mxCell>
         </object>
-        
-        
-        
-        
-        
         <mxCell id="ZmdBmaocXjaAovlzx6UU-3" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-field">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
@@ -6910,17 +6870,11 @@
         <mxCell id="ZmdBmaocXjaAovlzx6UU-5" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-obstacle">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        
-        
-        
-        
-        
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Finish this check&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Continue with the other state-law limits&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;State which test applies and the result. Then return to the main line and check any other limits raised by the facts.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 309–338. Chart navigation." id="state-final-commerce-done">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry x="2070" y="13010" width="500" height="130" as="geometry" />
+            <mxGeometry height="130" width="500" x="2070" y="13010" as="geometry" />
           </mxCell>
         </object>
-        
         <mxCell id="state-sequential-edge-commerce-commerce-scope" edge="1" parent="1" source="state-final-commerce" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=13;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="state-final-exception" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="2390" y="10090" as="targetPoint" />
@@ -6934,63 +6888,42 @@
             <mxPoint x="2310" y="10730" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        
-        
-        
-        
-        
-        
-        
         <mxCell id="state-sequential-edge-commerce-downstream-timber" edge="1" parent="1" source="state-final-market" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=13;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-timber" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-        
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<mxCell id="state-split-edge-public-classify" source="state-final-public" target="state-final-classify" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="Otherwise"><mxGeometry relative="1" as="geometry" /></mxCell>
-<mxCell id="state-split-edge-classify-strict" source="state-final-classify" target="state-final-strict" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="YES — discriminatory"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2320" y="11350" /><mxPoint x="1720" y="11350" /></Array></mxGeometry></mxCell>
-<mxCell id="state-split-edge-classify-pike" source="state-final-classify" target="state-final-pike" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="NO — nondiscriminatory"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2320" y="11350" /><mxPoint x="2920" y="11350" /></Array></mxGeometry></mxCell>
-<mxCell id="state-split-edge-public-pike" source="state-final-public" target="state-final-pike" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" value="All 3 → Pike"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2770" y="10805" /><mxPoint x="2770" y="11300" /><mxPoint x="3070" y="11300" /></Array></mxGeometry></mxCell>
-<mxCell id="state-split-edge-strict-outside" source="state-final-strict" target="state-final-outside" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" value="Both requirements proved"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2150" y="11630" /><mxPoint x="2150" y="12590" /><mxPoint x="2220" y="12590" /></Array></mxGeometry></mxCell>
-<mxCell id="state-split-edge-pike-outside" source="state-final-pike" target="state-final-outside" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" value="Burden not clearly excessive"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2590" y="11615" /><mxPoint x="2590" y="12590" /><mxPoint x="2420" y="12590" /></Array></mxGeometry></mxCell>
-<mxCell id="state-split-edge-outside-commerce-done" source="state-final-outside" target="state-final-commerce-done" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="Within territorial authority"><mxGeometry relative="1" as="geometry" /></mxCell>
-
-<mxCell id="state-split-edge-pike-kassel" source="state-final-pike" target="state-final-kassel" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry" /></mxCell>
-<mxCell id="state-split-edge-outside-pork" source="state-final-outside" target="state-final-pork" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry" /></mxCell>
-
-<mxCell id="state-split-edge-strict-bacchus" source="state-final-strict" target="state-final-bacchus" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry" /></mxCell>
-<mxCell id="state-split-edge-strict-philly" source="state-final-strict" target="state-final-philly" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry" /></mxCell>
-
-<mxCell id="state-split-edge-strict-maine" source="state-final-strict" target="state-final-maine" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1400" y="11570" /><mxPoint x="1400" y="11855" /></Array></mxGeometry></mxCell>
-
-<mxCell id="state-split-edge-pike-clover" source="state-final-pike" target="state-final-clover" parent="1" edge="1" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" value=""><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="3230" y="11560" /><mxPoint x="3230" y="11850" /></Array></mxGeometry></mxCell>
-</root>
+        <mxCell id="state-split-edge-public-classify" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-classify" value="Otherwise">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="state-split-edge-public-pike" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" target="state-final-pike" value="All 3 → Pike">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2770" y="10805" />
+              <mxPoint x="2770" y="11300" />
+              <mxPoint x="3070" y="11300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="state-split-edge-outside-commerce-done" edge="1" parent="1" source="state-final-outside" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-commerce-done" value="Within territorial authority">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="state-split-edge-pike-kassel" edge="1" parent="1" source="state-final-pike" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-kassel" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="state-split-edge-outside-pork" edge="1" parent="1" source="state-final-outside" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-pork" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="state-split-edge-strict-philly" edge="1" parent="1" source="state-final-strict" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-philly" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="state-split-edge-pike-clover" edge="1" parent="1" source="state-final-pike" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-clover" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3230" y="11560" />
+              <mxPoint x="3230" y="11850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
     </mxGraphModel>
   </diagram>
 </mxfile>
