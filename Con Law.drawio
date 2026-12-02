@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="6093" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="6536" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6846,9 +6846,17 @@
             <mxGeometry height="210" width="500" x="2870" y="12650" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="9mXKGndhPmOjMILS_YfL-7" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-pike">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9mXKGndhPmOjMILS_YfL-8" connectable="0" parent="9mXKGndhPmOjMILS_YfL-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Even if nondiscriminatory&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.3132" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
         <object label="&lt;p style=&quot;text-align: center; margin: 5px 7px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;4. States can favor public&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 5px 7px 0px;&quot;&gt;&lt;i style=&quot;font-size: 14px;&quot;&gt;United Haulers&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Check all three:&lt;br&gt;&lt;b&gt;(1)&lt;/b&gt;&amp;nbsp;favors Public provider;&lt;br&gt;&lt;b&gt;(2)&lt;/b&gt; Traditional governmental function;&lt;br&gt;&lt;b&gt;(3)&lt;/b&gt; All private competitors treated equally, local or out-of-state.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Ordinances required trash delivery to publicly owned facilities and treated all private firms alike.&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 309–338. Solid arrows: analysis; dashed arrows: case illustrations." link="https://www.law.cornell.edu/supremecourt/text/05-1345" id="state-final-public">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="250" width="500" x="2060" y="10680" as="geometry" />
+            <mxGeometry height="250" width="500" x="2340" y="10680" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;7. Does the law reach too far outside the State?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;National Pork Producers&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;Direct regulation of transactions with no sufficient state connection:&lt;/b&gt; exceeds territorial authority.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;b&gt;In-state rule that affects conduct elsewhere:&lt;/b&gt; outside effects alone do not invalidate it.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Example: conditions on pork &lt;b&gt;sold in California&lt;/b&gt; can affect farms elsewhere.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 330–332. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/21-468" id="state-final-outside">
@@ -6886,17 +6894,8 @@
         <mxCell id="state-sequential-edge-commerce-downstream-timber" edge="1" parent="1" source="state-final-market" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=13;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-timber" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-split-edge-public-classify" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-classify" value="Otherwise">
+        <mxCell id="state-split-edge-public-classify" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-classify" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state-split-edge-public-pike" edge="1" parent="1" source="state-final-public" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" target="state-final-pike" value="All 3 → Pike">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="2770" y="10805" />
-              <mxPoint x="2770" y="11300" />
-              <mxPoint x="3070" y="11300" />
-            </Array>
-          </mxGeometry>
         </mxCell>
         <mxCell id="state-split-edge-outside-commerce-done" edge="1" parent="1" source="state-final-outside" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-commerce-done" value="Within territorial authority">
           <mxGeometry relative="1" as="geometry" />
