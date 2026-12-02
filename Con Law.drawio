@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="6093" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5243" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6070,7 +6070,10 @@
             <mxGeometry height="160" width="440" x="7300" y="9900" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Contracts Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · state / local laws&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Protects &lt;b&gt;existing contractual obligations&lt;/b&gt;; not future contracts or federal legislation.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;(1) &lt;b&gt;Substantial impairment&lt;/b&gt;?&lt;br&gt;(2) &lt;b&gt;Private contract&lt;/b&gt; or the &lt;b&gt;government’s own obligation&lt;/b&gt;?&lt;/p&gt;" tooltip="Joondeph (2026), pp. 427–430." id="state-final-contract">
+        <mxCell id="wYXZxsfslCh2mFReoUtH-8" edge="1" parent="1" source="state-final-contract" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-impairment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Contracts Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · state / local laws&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Protects &lt;b&gt;existing contractual obligations&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;(1) &lt;b&gt;Substantial impairment&amp;nbsp;&lt;/b&gt;&lt;br&gt;(2) &lt;b&gt;Private contract&lt;/b&gt; or the &lt;b&gt;government’s own obligation&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 427–430." id="state-final-contract">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="145" width="440" x="9650" y="9900" as="geometry" />
           </mxCell>
@@ -6085,7 +6088,7 @@
             <mxGeometry height="215" width="440" x="13200" y="9900" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="state-edge-outsiders-property" edge="1" parent="1" source="state-final-outsiders" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-property" value="Also test property">
+        <mxCell id="state-edge-outsiders-property" edge="1" parent="1" source="state-final-outsiders" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-property" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="state-edge-property-contract" edge="1" parent="1" source="state-final-property" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-contract" value="Also test existing obligations">
@@ -6148,9 +6151,12 @@
         <mxCell id="wYXZxsfslCh2mFReoUtH-1" edge="1" parent="1" source="state-final-physical" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-loretto">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="wYXZxsfslCh2mFReoUtH-5" edge="1" parent="1" source="state-final-physical" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-public-use">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Physical taking&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Per se taking&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Taking &lt;b&gt;title, possession, or the right to exclude&lt;/b&gt; for government or a third party generally requires compensation.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 390–401." link="https://www.law.cornell.edu/supremecourt/text/20-107" id="state-final-physical">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="120" width="400" x="6300" y="10260" as="geometry" />
+            <mxGeometry height="120" width="400" x="6290" y="10380" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="wYXZxsfslCh2mFReoUtH-2" edge="1" parent="1" source="state-final-regulation" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-lucas-rule">
@@ -6159,69 +6165,79 @@
         <mxCell id="wYXZxsfslCh2mFReoUtH-3" edge="1" parent="1" source="state-final-regulation" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-penn-rule">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="wYXZxsfslCh2mFReoUtH-6" edge="1" parent="1" source="state-final-regulation" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-public-use">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;Regulatory taking&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 401–409." link="https://www.law.cornell.edu/supremecourt/text/505/1003" id="state-final-regulation">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="82.5" width="410" x="7090" y="10260" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="wYXZxsfslCh2mFReoUtH-4" edge="1" parent="1" source="state-final-exaction" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-dolan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wYXZxsfslCh2mFReoUtH-7" edge="1" parent="1" source="state-final-exaction" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-public-use">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Conditional exceptions to statues&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;property exceptions&amp;nbsp;must have an essential&lt;b&gt;&amp;nbsp;(1) nexus and (2) rough proportionality to the development’s impacts&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Failed test → requires property actually taken.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 410–418." link="https://www.law.cornell.edu/supremecourt/text/11-1447" id="state-final-exaction">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="120" width="350" x="7820" y="10380" as="geometry" />
+            <mxGeometry height="120" width="350" x="7880" y="10580" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Public Use&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) &lt;b&gt;Public use:&lt;/b&gt; a genuine &lt;b&gt;public purpose&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;then &amp;nbsp;&lt;b&gt;Just compensation:&lt;/b&gt;&amp;nbsp;&lt;b&gt;fair market value&lt;/b&gt; of the interest taken &lt;b&gt;at the time of taking&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;No public use -&amp;gt; unconstitutional&lt;/p&gt;" tooltip="Joondeph (2026), pp. 409, 418–427." link="https://www.law.cornell.edu/supremecourt/text/04-108" id="state-final-public-use">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="145" width="430" x="7200" y="11320" as="geometry" />
+            <mxGeometry height="145" width="430" x="7190" y="11150" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Union access was a taking&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Cedar Point Nursery v. Hassid (2021)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California gave union organizers &lt;b&gt;recurring access to farms&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Took the owners’ &lt;b&gt;right to exclude&lt;/b&gt;, even though entry was intermittent. &lt;b&gt;Per se taking.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 392–401." link="https://www.law.cornell.edu/supremecourt/text/20-107" id="state-final-cedar">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="300" x="5960" y="10485" as="geometry" />
+            <mxGeometry height="150" width="300" x="6020" y="10730" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Total deprivation&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Lucas rule&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Loss of &lt;b&gt;all economically beneficial use of land&lt;/b&gt; → &lt;b&gt;per se taking&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Exception:&lt;/b&gt;&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;New regulation: &lt;b&gt;a taking&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Old regulation when bought: &lt;b&gt;not a taking&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 402–408." link="https://www.law.cornell.edu/supremecourt/text/505/1003" id="state-final-lucas-rule">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="190" width="370" x="6880" y="10420" as="geometry" />
+            <mxGeometry height="190" width="370" x="6840" y="10420" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Coastal lots rendered valueless&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Lucas v. South Carolina Coastal Council (1992)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;New Construction ban eliminated &lt;b&gt;all beneficial use,&lt;/b&gt;&amp;nbsp;thus was a taking.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 402–408." link="https://www.law.cornell.edu/supremecourt/text/505/1003" id="state-final-lucas">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="145" width="370" x="6850" y="10670" as="geometry" />
+            <mxGeometry height="145" width="370" x="6920" y="10670" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Less than total deprivation&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Penn Central factors&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Economic impact&lt;/b&gt;.&lt;br&gt;(2) Interference with &lt;b&gt;reasonable investment-backed expectations&lt;/b&gt;.&lt;br&gt;(3) &lt;b&gt;Character of government action&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Lost value alone is not conclusive.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 408–410." link="https://www.law.cornell.edu/supremecourt/text/438/104" id="state-final-penn-rule">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="145" width="380" x="7300" y="10410" as="geometry" />
+            <mxGeometry height="145" width="380" x="7360" y="10410" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Landmark restriction allowed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Penn Central v. New York City (1978)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;New York denied a tower above Grand Central, but the &lt;b&gt;terminal remained usable&lt;/b&gt; and development rights were transferable.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;No taking&lt;/b&gt; on the whole property and circumstances.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 408–409." link="https://www.law.cornell.edu/supremecourt/text/438/104" id="state-final-penn">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="145" width="410" x="7310" y="10623" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Legislative conditions also face review&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Sheetz v. County of El Dorado (2024)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A building permit required a &lt;b&gt;legislatively imposed traffic-impact fee&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;No legislative exemption&lt;/b&gt; from Nollan / Dolan. &lt;b&gt;Remanded&lt;/b&gt;; the Court did not decide the fee’s ultimate validity.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 413–418." link="https://www.law.cornell.edu/supremecourt/text/22-1074" id="state-final-sheetz">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="155" width="400" x="8460" y="11030" as="geometry" />
+            <mxGeometry height="145" width="410" x="7440" y="10625" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Economic redevelopment qualified&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Kelo v. City of New London (2005)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;City transferred condemned land to private developers under an &lt;b&gt;integrated redevelopment plan&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The plan’s &lt;b&gt;public purpose&lt;/b&gt;&amp;nbsp;for redevelopment satisfied public use. Private ownership alone did not invalidate it.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 419–427." link="https://www.law.cornell.edu/supremecourt/text/04-108" id="state-final-kelo">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="400" x="7140" y="11580" as="geometry" />
+            <mxGeometry height="150" width="400" x="7130" y="11410" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Substantial impairment?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Sveen v. Melin&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Consider whether the later law:&lt;br&gt;(1) &lt;b&gt;Undermines the contractual bargain&lt;/b&gt;.&lt;br&gt;(2) Interferes with &lt;b&gt;reasonable expectations&lt;/b&gt;.&lt;br&gt;(3) Prevents &lt;b&gt;safeguarding or reinstating rights&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;No substantial impairment → no Contracts Clause violation.&lt;/b&gt;&lt;br&gt;If substantial → distinguish the parties below.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 427–428." link="https://www.law.cornell.edu/supremecourt/text/16-1432" id="state-final-impairment">
+        <mxCell id="wYXZxsfslCh2mFReoUtH-9" edge="1" parent="1" source="state-final-impairment" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-private">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wYXZxsfslCh2mFReoUtH-10" edge="1" parent="1" source="state-final-impairment" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-own">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Substantial impairment&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Sveen v. Melin&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Consider whether the later law:&lt;br&gt;(1) &lt;b&gt;Undermines the contractual bargain&lt;/b&gt;.&lt;br&gt;(2) Interferes with &lt;b&gt;reasonable expectations&lt;/b&gt;.&lt;br&gt;(3) Easy way to &lt;b&gt;preserve or restore the right&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;No Substantial&amp;nbsp;impairment -&amp;gt; fine&lt;/p&gt;" tooltip="Joondeph (2026), pp. 427–428." link="https://www.law.cornell.edu/supremecourt/text/16-1432" id="state-final-impairment">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="205" width="460" x="9580" y="10260" as="geometry" />
+            <mxGeometry height="160" width="380" x="9580" y="10140" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Private contracts&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Significant and legitimate public purpose&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Significant and legitimate public purpose&lt;/b&gt;, such as a broad social or economic problem.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) An &lt;b&gt;appropriate and reasonable&lt;/b&gt; adjustment serving that purpose.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Generally &lt;b&gt;deferential&lt;/b&gt;; more severe impairment receives closer scrutiny.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 428–429." link="https://www.law.cornell.edu/supremecourt/text/459/400" id="state-final-private">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Private contracts&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Significant and legitimate public purpose&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Significant and legitimate public purpose&lt;/b&gt;, such as a broad social or economic problem.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) An &lt;b&gt;appropriate and reasonable&lt;/b&gt; adjustment serving that purpose.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 428–429." link="https://www.law.cornell.edu/supremecourt/text/459/400" id="state-final-private">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="195" width="430" x="9150" y="10620" as="geometry" />
+            <mxGeometry height="195" width="430" x="9310" y="10410" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Government’s own contractual obligation&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Reasonable and necessary&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Impairment must be &lt;b&gt;reasonable and necessary to serve an important public purpose&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Closer review:&lt;/b&gt; the State’s self-interest reduces deference. Consider &lt;b&gt;less drastic alternatives&lt;/b&gt; and &lt;b&gt;foreseeability&lt;/b&gt;.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 430." link="https://www.law.cornell.edu/supremecourt/text/431/1" id="state-final-own">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="180" width="430" x="9880" y="10620" as="geometry" />
+            <mxGeometry height="180" width="430" x="9800" y="10410" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;States could not repeal their bond promise&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States Trust Co. v. New Jersey (1977)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;New York / New Jersey repealed a &lt;b&gt;covenant protecting bondholders&lt;/b&gt; to fund rail operations.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Invalid:&lt;/b&gt; less drastic alternatives existed, and the concerns were &lt;b&gt;foreseeable&lt;/b&gt;. Neither necessary nor reasonable.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 430." link="https://www.law.cornell.edu/supremecourt/text/431/1" id="state-final-trust">
@@ -6231,7 +6247,7 @@
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Divorce default was reversible&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Sveen v. Melin (2018)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Minnesota revoked an ex-spouse’s insurance-beneficiary designation after divorce.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Reflected &lt;b&gt;presumed intent&lt;/b&gt;; the owner could &lt;b&gt;restore the designation&lt;/b&gt;. &lt;b&gt;No substantial impairment.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 428." link="https://www.law.cornell.edu/supremecourt/text/16-1432" id="state-final-sveen">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="160" width="400" x="10140" y="10280" as="geometry" />
+            <mxGeometry height="160" width="400" x="10130" y="10140" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State action&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Individual-rights threshold&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Government conduct qualifies. Private conduct may qualify through:&lt;br&gt;(1) A &lt;b&gt;traditional, exclusive public function&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Government compulsion&lt;/b&gt;.&lt;br&gt;(3) &lt;b&gt;Joint action&lt;/b&gt; with government.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Funding / licensing alone is insufficient. The &lt;b&gt;Thirteenth Amendment&lt;/b&gt; can reach private conduct.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 369–377." link="https://www.law.cornell.edu/supremecourt/text/17-1702" id="state-final-state-action">
@@ -6289,17 +6305,17 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Physical property: size and type do not control&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Loretto (1982) · Horne (2015)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Loretto:&lt;/b&gt; required cable equipment on a building. Even a &lt;b&gt;small permanent occupation&lt;/b&gt; was a taking.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Horne:&lt;/b&gt; required growers to surrender raisins. Physical-takings protection also covers &lt;b&gt;personal property&lt;/b&gt;.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 390–392." link="https://www.law.cornell.edu/supremecourt/text/458/419" id="state-final-loretto">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="175" width="300" x="6500" y="10450" as="geometry" />
+            <mxGeometry height="175" width="300" x="6420" y="10742.5" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Public beach path did not address blocked views&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Nollan v. California Coastal Commission (1987)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A rebuilding permit required a &lt;b&gt;public beachfront easement&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Public passage did not fix the asserted view / access-perception problem. &lt;b&gt;No essential nexus.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 410–411." link="https://www.law.cornell.edu/supremecourt/text/483/825" id="state-final-nollan">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="400" x="7820" y="10590" as="geometry" />
+            <mxGeometry height="150" width="400" x="7810" y="10970" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Related purpose, insufficient proportionality&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Dolan v. City of Tigard (1994)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Store expansion required &lt;b&gt;public floodplain and bicycle-path dedications&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Flooding / traffic supplied a &lt;b&gt;nexus&lt;/b&gt;, but the city failed to show &lt;b&gt;rough proportionality&lt;/b&gt; to this development.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 411–412." link="https://www.law.cornell.edu/supremecourt/text/512/374" id="state-final-dolan">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Related purpose, insufficient proportionality&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Dolan v. City of Tigard (1994)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Store expansion required a&lt;b&gt;&amp;nbsp;bicycle-path dedications&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;A &lt;b&gt;nexus existed&lt;/b&gt;, but the city failed to show &lt;b&gt;rough proportionality&lt;/b&gt; to this development.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 411–412." link="https://www.law.cornell.edu/supremecourt/text/512/374" id="state-final-dolan">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="160" width="400" x="8360" y="10760" as="geometry" />
+            <mxGeometry height="160" width="400" x="8170" y="10750" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="v5fdGlirQn1-idS4uWYH-12" edge="1" parent="1" source="v5fdGlirQn1-idS4uWYH-7" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="v5fdGlirQn1-idS4uWYH-13" value="">
@@ -6338,12 +6354,12 @@
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State &amp;amp; local governments&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Can this government act?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Follow the main line and run &lt;b&gt;every check triggered by the facts&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A failed check can invalidate the measure; passing one does not end the analysis.&lt;/p&gt;" tooltip="Joondeph (2026), 285–286; reorganized from the Constitution-tab outline." id="state-final-start">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="340" x="-4800" y="9900" as="geometry" />
+            <mxGeometry height="210" width="340" x="-3705" y="9880" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Identify the actor and authority&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;State police power · local delegated authority&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;States have general police powers. Cities and counties need authority under state law, including any home-rule grant.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Tenth Amendment:&lt;/b&gt; reserved powers. &lt;b&gt;Article VI:&lt;/b&gt; the Constitution and valid federal laws and treaties are supreme.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Solid arrows organize the analysis. Dashed arrows attach case illustrations.&lt;/p&gt;" tooltip="Joondeph (2026), 285–286; Constitution Art. VI and Amendment X; reorganized from the Constitution-tab outline." id="state-final-authority">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="245" width="440" x="-4850" y="10260" as="geometry" />
+            <mxGeometry height="245" width="440" x="-3755" y="10240" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-start-authority" edge="1" parent="1" source="state-final-start" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-authority" value="">
@@ -6351,12 +6367,12 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;1. Federal immunity&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[1] Discrimination&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[2] Direct Regulation&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[3] State liability for federal action&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 285–292; reorganized from the Constitution-tab outline." id="state-final-federal">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="140" width="360" x="-3400" y="9900" as="geometry" />
+            <mxGeometry height="140" width="360" x="-2305" y="9880" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal preemption&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;i&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Supremacy Clause &amp;nbsp;&lt;/span&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Valid federal law renders state law unenforceable to the extent it occupies the relevant field, or conflicts with state law.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-preempt-gate">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="100" width="365" x="-1245" y="9900" as="geometry" />
+            <mxGeometry height="100" width="365" x="-150" y="9880" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="Tq13MRsJRYVprFnpzKU3-1" edge="1" parent="1" source="state-final-commerce" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-pike">
@@ -6387,7 +6403,7 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Has Congress waived immunity?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;font style=&quot;font-size: 13px;&quot;&gt;&lt;i&gt;U.S. v. Washington&lt;/i&gt;&lt;/font&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A &quot;clear and unambiguous&quot; waiver can permit state taxation or regulation.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 286–292; reorganized from the Constitution-tab outline." id="state-final-immunity">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="110" width="390" x="-3400" y="10260" as="geometry" />
+            <mxGeometry height="110" width="390" x="-2305" y="10240" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-federal-immunity" edge="1" parent="1" source="state-final-federal" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-immunity" value="">
@@ -6395,7 +6411,7 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Direct regulation on federal government&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A state cannot impose a tax directly on federal operations without federal consent.&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 286–294. " id="state-final-direct">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="130" width="360" x="-4000" y="10620" as="geometry" />
+            <mxGeometry height="130" width="360" x="-2905" y="10600" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="ZmdBmaocXjaAovlzx6UU-1" edge="1" parent="1" source="state-final-discrim-fed" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-washington">
@@ -6406,56 +6422,56 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Discrimination against federal employees&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Does the law impose a heavier burden on the federal government?&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 289–294. Authority: https://www.law.cornell.edu/supremecourt/text/17-419" link="https://www.law.cornell.edu/supremecourt/text/17-419" id="state-final-discrim-fed">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="110" width="375" x="-3415" y="10670" as="geometry" />
+            <mxGeometry height="110" width="375" x="-2320" y="10650" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State liability for a federal action&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Was the act (1) &lt;b&gt;authorized by federal law&lt;/b&gt; and (2) &amp;nbsp;&lt;b&gt;necessary and proper to perform &lt;/b&gt;the federal duty?&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 287–288. Authority: https://www.law.cornell.edu/supremecourt/text/135/1" link="https://www.law.cornell.edu/supremecourt/text/135/1" id="state-final-officer">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="110" width="375" x="-2710" y="10640" as="geometry" />
+            <mxGeometry height="110" width="375" x="-1615" y="10620" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-immunity-direct" edge="1" parent="1" source="state-final-immunity" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-direct" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-3180" y="10550" />
-              <mxPoint x="-3780" y="10550" />
+              <mxPoint x="-2085" y="10530" />
+              <mxPoint x="-2685" y="10530" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="state-rework-edge-immunity-discrim-fed" edge="1" parent="1" source="state-final-immunity" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-discrim-fed" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-3180" y="10550" />
-              <mxPoint x="-3180" y="10550" />
+              <mxPoint x="-2085" y="10530" />
+              <mxPoint x="-2085" y="10530" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="state-rework-edge-immunity-officer" edge="1" parent="1" source="state-final-immunity" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-officer" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-3180" y="10550" />
-              <mxPoint x="-2580" y="10550" />
+              <mxPoint x="-2085" y="10530" />
+              <mxPoint x="-1485" y="10530" />
             </Array>
           </mxGeometry>
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State could not tax the federal bank&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;McCulloch v. Maryland (1819)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Maryland taxed the Bank of the United States, a valid federal instrumentality.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Violation of the supremacy clause&lt;/p&gt;" tooltip="Joondeph (2026), 286; McCulloch discussion; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/17/316" id="state-final-mcculloch-state">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="120" width="360" x="-4130" y="10810" as="geometry" />
+            <mxGeometry height="120" width="360" x="-3035" y="10790" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;Taxing pension was allowed due to federal Waiver&amp;nbsp;&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Dawson v. Steager (2019)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;West Virginia wanted to tax a federal pension which was allowed since the federal govemenrt allowed this, unless the tax was discriminating on another basis like how much the tax was between state and federal pensions&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 289–293. Authority: https://www.law.cornell.edu/supremecourt/text/17-419" link="https://www.law.cornell.edu/supremecourt/text/17-419" id="state-final-dawson">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="160" width="390" x="-3290" y="10870" as="geometry" />
+            <mxGeometry height="160" width="390" x="-2195" y="10850" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal contractors can&#39;t be singled out&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Washington (2022)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A workers’ compensation law specially favored workers at a federal nuclear-cleanup site, increasing burdens on federal contractors.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;That discriminatory treatment violated intergovernmental immunity. The asserted federal waiver did not clearly authorize it.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 293–294. Authority: https://www.law.cornell.edu/supremecourt/text/21-404" link="https://www.law.cornell.edu/supremecourt/text/21-404" id="state-final-washington">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="375" x="-3690" y="10890" as="geometry" />
+            <mxGeometry height="150" width="375" x="-2595" y="10870" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Murder in protection of a Justice&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;In re Neagle (1890)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A deputy marshal killed an assailant while protecting Justice Field and was held on a state murder charge.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Relinquishment to federal government was proper because the protection was federally authorized and the marshal did no more than necessary and proper to perform that duty.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 287–288. Authority: https://www.law.cornell.edu/supremecourt/text/135/1" link="https://www.law.cornell.edu/supremecourt/text/135/1" id="state-final-neagle">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="440" x="-2770" y="10800" as="geometry" />
+            <mxGeometry height="150" width="440" x="-1675" y="10780" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-direct-mcculloch-state" edge="1" parent="1" source="state-final-direct" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-mcculloch-state" value="">
@@ -6466,42 +6482,42 @@
         </mxCell>
         <mxCell id="state-rework-edge-preempt-gate-preemption" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="state-final-express" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-1062.5" y="10140" as="targetPoint" />
+            <mxPoint x="32.5" y="10120" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Express preemption&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The valid federal law expressly replaces state law in its language.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-express">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="85" width="310" x="-1630" y="10230" as="geometry" />
+            <mxGeometry height="85" width="310" x="-535" y="10210" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Field preemption&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Federal regulation may leave no room for state supplementation in the occupied field. Congress&#39;s legislation occupies the entire field or regulation and there is inherently no room for state law.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-field">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="95" width="400" x="-1560" y="10390" as="geometry" />
+            <mxGeometry height="95" width="400" x="-465" y="10370" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Impossibility conflict&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;State law yields where compliance with both federal and state requirements is impossible.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-impossible">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="85" width="330" x="-1090" y="10372.5" as="geometry" />
+            <mxGeometry height="85" width="330" x="5" y="10352.5" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Obstacle conflict&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;State law is preempted to the extent it frustrates the purposes and objectives Congress’s.&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-obstacle">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="95" width="300" x="-590" y="10320" as="geometry" />
+            <mxGeometry height="95" width="300" x="505" y="10300" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Nuclear safety was the occupied field&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Federal law occupied nuclear-safety regulation, but preserved state authority over economic need, reliability and rates.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California’s construction restriction addressed the economic consequences of unresolved waste disposal. The Court accepted that economic purpose.&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="360" x="-1580" y="10570" as="geometry" />
+            <mxGeometry height="150" width="360" x="-485" y="10550" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal permission was not a command&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A federal license permitted construction of a nuclear plant; it did not require the utility to build one.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California’s additional economic restriction therefore did not make compliance with federal and state law impossible.&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge-impossible">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="160" width="420" x="-1120" y="10560" as="geometry" />
+            <mxGeometry height="160" width="420" x="-25" y="10540" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Promotion of nuclear power had limits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress promoted nuclear power and California’s restriction did not frustrate the federal scheme merely because it slowed construction.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge-obstacle">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="130" width="360" x="-605" y="10540" as="geometry" />
+            <mxGeometry height="130" width="360" x="490" y="10520" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-field-pge" edge="1" parent="1" source="state-final-field" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-pge" value="">
@@ -6648,7 +6664,7 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Unexpected pension obligation failed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Allied Structural Steel v. Spannaus (1978)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Minnesota imposed a &lt;b&gt;retroactive pension-funding charge&lt;/b&gt; beyond the employer’s contractual promises.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Severe, unanticipated impairment&lt;/b&gt;; not directed to a broad, general social or economic problem. &lt;b&gt;Invalid.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 429." link="https://www.law.cornell.edu/supremecourt/text/438/234" id="state-final-allied">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="165" width="410" x="9160" y="10930" as="geometry" />
+            <mxGeometry height="165" width="410" x="9220" y="10670" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-polish-edge-property-physical" edge="1" parent="1" source="state-final-property" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-physical" value="">
@@ -6690,32 +6706,8 @@
         <mxCell id="state-polish-edge-public-use-kelo" edge="1" parent="1" source="state-final-public-use" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-kelo" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-polish-edge-contract-impairment" edge="1" parent="1" source="state-final-contract" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-impairment" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="9870" y="10200" />
-              <mxPoint x="9810" y="10200" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="state-polish-edge-impairment-sveen" edge="1" parent="1" source="state-final-impairment" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-sveen" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state-polish-edge-impairment-private" edge="1" parent="1" source="state-final-impairment" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-private" value="If substantial">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="9810" y="10550" />
-              <mxPoint x="9365" y="10550" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-polish-edge-impairment-own" edge="1" parent="1" source="state-final-impairment" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-own" value="If substantial">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="9810" y="10550" />
-              <mxPoint x="10095" y="10550" />
-            </Array>
-          </mxGeometry>
         </mxCell>
         <mxCell id="state-polish-edge-private-allied" edge="1" parent="1" source="state-final-private" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-allied" value="">
           <mxGeometry relative="1" as="geometry" />
