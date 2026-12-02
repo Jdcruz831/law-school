@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="5978" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5078" dy="462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6078,6 +6078,15 @@
             <mxGeometry height="145" width="440" x="9650" y="9900" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="B-iiw3PmbQpUCOr8OKLo-3" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-state-action">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B-iiw3PmbQpUCOr8OKLo-5" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-retro">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="B-iiw3PmbQpUCOr8OKLo-6" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-attainder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Other constitutional limits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Rights + Article I, §10 prohibitions&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;State action and individual rights&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Ex Post Facto Clause&lt;/b&gt;.&lt;br&gt;(3) &lt;b&gt;Bill of Attainder Clause&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Run each check implicated by the facts.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 369–388, 430–440." id="state-final-rights">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="140" width="440" x="11650" y="9900" as="geometry" />
@@ -6091,13 +6100,13 @@
         <mxCell id="state-edge-outsiders-property" edge="1" parent="1" source="state-final-outsiders" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-property" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-edge-property-contract" edge="1" parent="1" source="state-final-property" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-contract" value="Also test existing obligations">
+        <mxCell id="state-edge-property-contract" edge="1" parent="1" source="state-final-property" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-contract" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-edge-contract-rights" edge="1" parent="1" source="state-final-contract" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-rights" value="Also test rights / punishment">
+        <mxCell id="state-edge-contract-rights" edge="1" parent="1" source="state-final-contract" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-rights" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-edge-rights-answer" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4418604651162791;entryDx=0;entryDy=0;" target="state-final-answer" value="After all triggered checks">
+        <mxCell id="state-edge-rights-answer" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4418604651162791;entryDx=0;entryDy=0;" target="state-final-answer" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="17COZjUxsdjPW44unaZR-2" edge="1" parent="1" source="state-final-visitor" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="17COZjUxsdjPW44unaZR-1" value="">
@@ -6252,57 +6261,47 @@
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;State action&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Individual-rights threshold&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Government conduct qualifies. Private conduct may qualify through:&lt;br&gt;(1) A &lt;b&gt;traditional, exclusive public function&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Government compulsion&lt;/b&gt;.&lt;br&gt;(3) &lt;b&gt;Joint action&lt;/b&gt; with government.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Funding / licensing alone is insufficient. The &lt;b&gt;Thirteenth Amendment&lt;/b&gt; can reach private conduct.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 369–377." link="https://www.law.cornell.edu/supremecourt/text/17-1702" id="state-final-state-action">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="200" width="440" x="11000" y="10260" as="geometry" />
+            <mxGeometry height="200" width="440" x="10850" y="10210" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Ex Post Facto Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · retroactive criminal laws&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A later law may not retroactively:&lt;br&gt;(1) &lt;b&gt;Criminalize previously innocent conduct&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Increase punishment&lt;/b&gt;.&lt;br&gt;(3) Permit conviction on &lt;b&gt;lesser proof&lt;/b&gt; or &lt;b&gt;eliminate a defense&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Criminal / punitive measures, not ordinary civil liability. A civil label can be overcome by the &lt;b&gt;clearest proof&lt;/b&gt; of punitive purpose or effect.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 430–439." link="https://www.law.cornell.edu/supremecourt/text/12-62" id="state-final-retro">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="225" width="440" x="11650" y="10260" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Bill of Attainder Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · legislative punishment&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Named persons or an ascertainable group&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Punishment&lt;/b&gt; imposed by legislation.&lt;br&gt;(3) &lt;b&gt;Without judicial trial&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Punishment:&lt;/b&gt; consider historical sanctions, whether the burden reasonably serves a &lt;b&gt;nonpunitive purpose&lt;/b&gt;, and &lt;b&gt;legislative intent&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Can include exclusion from employment; not limited to criminal sentences.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 439–440." link="https://www.law.cornell.edu/supremecourt/text/328/303" id="state-final-attainder">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="225" width="440" x="12300" y="10260" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Private cable operator was not a state actor&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Manhattan Community Access v. Halleck (2019)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A private public-access cable operator suspended producers.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Hosting speech was &lt;b&gt;not a traditional, exclusive public function&lt;/b&gt;. Government designation / regulation did not change that.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 371–376." link="https://www.law.cornell.edu/supremecourt/text/17-1702" id="state-final-halleck">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="145" width="440" x="11000" y="10560" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Which individual right applies?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Fourteenth Amendment · Due Process Clause&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Selective incorporation:&lt;/b&gt; a Bill of Rights guarantee applies to states if &lt;b&gt;fundamental to ordered liberty&lt;/b&gt; and &lt;b&gt;deeply rooted in the Nation’s history and tradition&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;An incorporated right uses the &lt;b&gt;same standard&lt;/b&gt; against states and the federal government.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Also check &lt;b&gt;due process&lt;/b&gt; and &lt;b&gt;equal protection&lt;/b&gt; when implicated.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 377–388." link="https://www.law.cornell.edu/supremecourt/text/17-1091" id="state-final-incorporation">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="200" width="440" x="11000" y="10810" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Excessive Fines Clause applies to states&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Timbs v. Indiana (2019)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Indiana sought forfeiture of a vehicle after a drug offense.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The Eighth Amendment protection was &lt;b&gt;incorporated through due process&lt;/b&gt;. Remanded; the Court did not decide whether this forfeiture was excessive.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 382–388." link="https://www.law.cornell.edu/supremecourt/text/17-1091" id="state-final-timbs">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="440" x="11000" y="11120" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Higher advisory sentencing range failed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Peugh v. United States (2013)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Later Guidelines recommended a higher sentence for earlier conduct.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Sufficient risk of increased punishment&lt;/b&gt; violated the clause, even though the Guidelines were &lt;b&gt;advisory&lt;/b&gt;. Federal case; same substantive state rule.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 432–439." link="https://www.law.cornell.edu/supremecourt/text/12-62" id="state-final-peugh">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="155" width="440" x="11650" y="10590" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Expired criminal prosecution could not revive&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Stogner v. California (2003)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California revived prosecutions after their &lt;b&gt;limitations periods expired&lt;/b&gt;. &lt;b&gt;Ex post facto violation.&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The holding concerned already-expired periods; extension before expiration was reserved.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 439." link="https://supreme.justia.com/cases/federal/us/539/607/" id="state-final-stogner">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="145" width="440" x="11650" y="10840" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Named employees barred from federal pay&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Lovett (1946)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress barred salary payments to &lt;b&gt;three named employees&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Legislative employment punishment without trial&lt;/b&gt; was a bill of attainder. Federal case; the parallel ban applies to states.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 440." link="https://www.law.cornell.edu/supremecourt/text/328/303" id="state-final-lovett">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="145" width="440" x="12300" y="10590" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Can this plaintiff obtain this remedy?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Return to the judicial branch above&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Check jurisdiction, standing, timing, cause of action, proper defendant and requested relief.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Distinguish state sovereign immunity from municipal liability and individual-officer defenses. The answer depends on the claim, defendant and remedy.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;A procedural or remedial barrier does not establish that the challenged action is constitutional.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), Judicial section cross-reference; source chart final checks. " id="state-final-court">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="235" width="440" x="13200" y="10300" as="geometry" />
-          </mxCell>
-        </object>
-        <mxCell id="state-edge-answer-court" edge="1" parent="1" source="state-final-answer" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-court" value="">
+        <mxCell id="B-iiw3PmbQpUCOr8OKLo-4" edge="1" parent="1" source="state-final-retro" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-stogner">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Ex Post Facto Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · retroactive criminal laws&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A later law may not retroactively:&lt;br&gt;(1) &lt;b&gt;Criminalize previously innocent conduct&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Increase punishment&lt;/b&gt;.&lt;br&gt;(3) Permit conviction on &lt;b&gt;lesser proof&lt;/b&gt; or &lt;b&gt;eliminate a defense&lt;/b&gt;.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 430–439." link="https://www.law.cornell.edu/supremecourt/text/12-62" id="state-final-retro">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="150" width="370" x="11750" y="10235" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Bill of Attainder Clause&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §10 · legislative punishment&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(1) &lt;b&gt;Named persons or an ascertainable group&lt;/b&gt;.&lt;br&gt;(2) &lt;b&gt;Punishment&lt;/b&gt; imposed by legislation.&lt;br&gt;(3) &lt;b&gt;Without judicial trial&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Punishment:&lt;/b&gt; consider historical sanctions, whether the burden reasonably serves a &lt;b&gt;nonpunitive purpose&lt;/b&gt;, and &lt;b&gt;legislative intent&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 439–440." link="https://www.law.cornell.edu/supremecourt/text/328/303" id="state-final-attainder">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="185" width="380" x="12390" y="10200" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;Public television channels was not a traditional government function&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Manhattan Community Access v. Halleck (2019)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Operating &lt;b&gt;public television channels was not a traditional&lt;/b&gt;&amp;nbsp;government function, so the private &lt;b&gt;operator’s restriction of speech was not state action&lt;/b&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 371–376." link="https://www.law.cornell.edu/supremecourt/text/17-1702" id="state-final-halleck">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="145" width="440" x="11050" y="10560" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Individual rights also applies to States&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Timbs v. Indiana (2019)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Incorporated Bill of Rights protections apply equally to federal, state, and local governments&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Excessive Fines Clause applies to states through the Fourteenth Amendment’s Due Process Claus&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 382–388." link="https://www.law.cornell.edu/supremecourt/text/17-1091" id="state-final-timbs">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="150" width="440" x="10580" y="10540" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Higher advisory guidelines failed&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Peugh v. United States (2013)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Later Guidelines recommended a higher sentence for earlier conduct.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Sufficient risk of increased punishment&lt;/b&gt; violated the clause, even though the Guidelines were &lt;b&gt;advisory&lt;/b&gt;.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 432–439." link="https://www.law.cornell.edu/supremecourt/text/12-62" id="state-final-peugh">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="145" width="340" x="11910" y="10480" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Expired criminal prosecution could not revive&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Stogner v. California (2003)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California revived prosecutions after their &lt;b&gt;limitations periods expired&lt;/b&gt;. &lt;b&gt;Ex post facto violation.&lt;/b&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 439." link="https://supreme.justia.com/cases/federal/us/539/607/" id="state-final-stogner">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="140" width="320" x="11540" y="10480" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Named employees barred from federal pay&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Lovett (1946)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress barred salary payments to &lt;b&gt;three named employees&lt;/b&gt;.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Legislative employment punishment without trial&lt;/b&gt; was a bill of attainder.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Exclusion from paid federal employment&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), pp. 440." link="https://www.law.cornell.edu/supremecourt/text/328/303" id="state-final-lovett">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="140" width="400" x="12450" y="10440" as="geometry" />
+          </mxCell>
+        </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Physical property: size and type do not control&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Loretto (1982) · Horne (2015)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Loretto:&lt;/b&gt; required cable equipment on a building. Even a &lt;b&gt;small permanent occupation&lt;/b&gt; was a taking.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;b&gt;Horne:&lt;/b&gt; required growers to surrender raisins. Physical-takings protection also covers &lt;b&gt;personal property&lt;/b&gt;.&lt;/p&gt;" tooltip="Joondeph (2026), pp. 390–392." link="https://www.law.cornell.edu/supremecourt/text/458/419" id="state-final-loretto">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
             <mxGeometry height="175" width="300" x="6420" y="10742.5" as="geometry" />
@@ -6715,54 +6714,16 @@
         <mxCell id="state-polish-edge-own-trust" edge="1" parent="1" source="state-final-own" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-trust" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-polish-edge-rights-state-action" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-state-action" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="11870" y="10170" />
-              <mxPoint x="11220" y="10170" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-polish-edge-rights-retro" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-retro" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="11870" y="10170" />
-              <mxPoint x="11870" y="10170" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-polish-edge-rights-attainder" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-attainder" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="11870" y="10170" />
-              <mxPoint x="12520" y="10170" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-polish-edge-state-action-halleck" edge="1" parent="1" source="state-final-state-action" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-halleck" value="">
+        <mxCell id="state-polish-edge-state-action-halleck" edge="1" parent="1" source="state-final-state-action" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-halleck" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="state-polish-edge-state-action-incorporation" edge="1" parent="1" source="state-final-state-action" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="state-final-incorporation" value="If state action">
+        <mxCell id="state-polish-edge-incorporation-timbs" edge="1" parent="1" source="state-final-state-action" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-timbs" value="">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="10930" y="10360" />
-              <mxPoint x="10930" y="10910" />
-            </Array>
+            <mxPoint x="10740" y="10580" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="state-polish-edge-incorporation-timbs" edge="1" parent="1" source="state-final-incorporation" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-timbs" value="">
+        <mxCell id="state-polish-edge-retro-peugh" edge="1" parent="1" source="state-final-retro" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-peugh" value="">
           <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state-polish-edge-retro-peugh" edge="1" parent="1" source="state-final-retro" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-peugh" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state-polish-edge-retro-stogner" edge="1" parent="1" source="state-final-retro" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="state-final-stogner" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="12200" y="10372.5" />
-              <mxPoint x="12200" y="10912.5" />
-            </Array>
-          </mxGeometry>
         </mxCell>
         <mxCell id="state-polish-edge-attainder-lovett" edge="1" parent="1" source="state-final-attainder" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-lovett" value="">
           <mxGeometry relative="1" as="geometry" />
