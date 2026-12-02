@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="5928" dy="462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="6093" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6091,12 +6091,14 @@
         <mxCell id="state-edge-rights-answer" edge="1" parent="1" source="state-final-rights" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4418604651162791;entryDx=0;entryDy=0;" target="state-final-answer" value="After all triggered checks">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Discrimination against out-of-state citizens?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article IV · Privileges AND Immunities&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Protects:&lt;/b&gt; individual citizens of other states, not corporations. State and city residency preferences can trigger review.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;1. Protected privilege?&lt;/b&gt; Fundamental to interstate harmony: earning a living / professional practice, property ownership or access to courts. Recreational hunting is not protected.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;2. Unequal treatment?&lt;/b&gt; Are out-of-state citizens treated worse than residents in exercising that privilege?&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;3. If both yes, State must justify:&lt;/b&gt; a &lt;b&gt;substantial reason&lt;/b&gt; for the difference + a &lt;b&gt;substantial relationship&lt;/b&gt; between the discrimination and that reason. Are outsiders a peculiar source of the problem? Consider less restrictive alternatives.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;&lt;b&gt;No market-participant exemption.&lt;/b&gt; If either threshold is absent, this clause does not bar the measure; other constitutional limits may still apply.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. " id="state-final-visitor">
+        <mxCell id="17COZjUxsdjPW44unaZR-2" edge="1" parent="1" source="state-final-visitor" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="17COZjUxsdjPW44unaZR-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Discrimination Outsiders&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Privileges AND Immunities Clause&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Protects:&lt;/b&gt; individual citizens of other states, not corporations.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;(1) Protected privilege.&lt;/b&gt;&amp;nbsp;Fundamental to interstate harmony (aka earning a living, property ownership or access to courts)&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;(2) &amp;nbsp;Unequal treatment&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;3. If both yes, State must justify:&lt;/b&gt; a &lt;b&gt;substantial reason&lt;/b&gt; for the difference + a &lt;b&gt;substantial relationship&lt;/b&gt; between the discrimination and that reason. Are outsiders a peculiar source of the problem? Consider less restrictive alternatives.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;&lt;b&gt;No market-participant exemption.&lt;/b&gt; If either threshold is absent, this clause does not bar the measure; other constitutional limits may still apply.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. " id="state-final-visitor">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="350" width="440" x="4280" y="10280" as="geometry" />
+            <mxGeometry height="280" width="420" x="4280" y="10280" as="geometry" />
           </mxCell>
         </object>
-        
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;New bona fide resident penalized?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Fourteenth Amendment · Privileges OR Immunities&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Distinguish a visitor from someone who has become a citizen of the destination state.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The right to travel protects entry / exit, treatment as a welcome visitor, and equal treatment after settling. Use the relevant component.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 352–362. Authority: https://supreme.justia.com/cases/federal/us/526/489/" link="https://supreme.justia.com/cases/federal/us/526/489/" id="state-final-newcomer">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="210" width="440" x="4850" y="10300" as="geometry" />
@@ -6107,32 +6109,16 @@
             <mxGeometry height="220" width="440" x="5500" y="10300" as="geometry" />
           </mxCell>
         </object>
-        
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Nonresident fishing fee was excessive&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Toomer v. Witsell (1948)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;South Carolina charged out-of-state commercial shrimpers dramatically higher license fees.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Commercial fishing was a protected common calling. The State did not adequately relate the disparity to conservation burdens attributable to outsiders.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. Authority: https://www.law.cornell.edu/supremecourt/text/334/385" link="https://www.law.cornell.edu/supremecourt/text/334/385" id="state-final-toomer">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Nonresident fishing fee was excessive&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Toomer v. Witsell (1948)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;South Carolina charged out-of-state commercial shrimpers dramatically higher license fees.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Commercial fishing was a &lt;b&gt;protected common calling&lt;/b&gt;.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. Authority: https://www.law.cornell.edu/supremecourt/text/334/385" link="https://www.law.cornell.edu/supremecourt/text/334/385" id="state-final-toomer">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="210" width="440" x="4200" y="11000" as="geometry" />
+            <mxGeometry height="140" width="400" x="3870" y="10820" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;City hiring preference required scrutiny&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United Building Trades Council v. Camden (1984)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Camden required a share of workers on city projects to be city residents. The local preference burdened nonresidents’ pursuit of a common calling.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Article IV applied despite municipal sponsorship and market participation. The Court &lt;b&gt;remanded for justification&lt;/b&gt;; it did not simply strike the preference down.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. Authority: https://www.law.cornell.edu/supremecourt/text/465/208" link="https://www.law.cornell.edu/supremecourt/text/465/208" id="state-final-camden">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;City hiring preference required scrutiny&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United Building Trades Council v. Camden (1984)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Camden required a share of workers on city projects to be city residents.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;The Court &lt;b&gt;remanded for justification&lt;/b&gt;.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. Authority: https://www.law.cornell.edu/supremecourt/text/465/208" link="https://www.law.cornell.edu/supremecourt/text/465/208" id="state-final-camden">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="225" width="440" x="4200" y="11350" as="geometry" />
+            <mxGeometry height="150" width="360" x="4340" y="10820" as="geometry" />
           </mxCell>
         </object>
-        
-        <mxCell id="state-edge-art4-test-toomer" edge="1" parent="1" source="state-final-visitor" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-toomer" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        
-        <mxCell id="state-edge-art4-test-camden" edge="1" parent="1" source="state-final-visitor" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-camden" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="4100" y="10455" />
-              <mxPoint x="4100" y="11270" />
-              <mxPoint x="4420" y="11270" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Durational penalty or genuine residency rule?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Identify the benefit and the burden on travel&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;New bona fide residents ordinarily receive the same welfare benefits as longer-term residents. A penalty on migration requires compelling justification and narrow tailoring.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;Verifying genuine residence differs from penalizing its recent acquisition. Portable benefits, such as subsidized tuition, require their own analysis.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 352–362. Authority: https://supreme.justia.com/cases/federal/us/526/489/" link="https://supreme.justia.com/cases/federal/us/526/489/" id="state-final-residence">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="230" width="440" x="4850" y="10650" as="geometry" />
@@ -6878,6 +6864,20 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="state-three-edge-outside-pork" edge="1" parent="1" source="state-final-outside" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=13;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-pork" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17COZjUxsdjPW44unaZR-4" edge="1" parent="1" source="17COZjUxsdjPW44unaZR-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-toomer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17COZjUxsdjPW44unaZR-5" edge="1" parent="1" source="17COZjUxsdjPW44unaZR-1" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-camden">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;b&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;State Justification&lt;/span&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;(1)&lt;/b&gt;&amp;nbsp;a &lt;b&gt;substantial reason&lt;/b&gt; for the difference&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;(2) a &lt;b&gt;substantial relationship&lt;/b&gt; between the discrimination and that reason.&amp;nbsp;&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 339–352. " id="17COZjUxsdjPW44unaZR-1">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="110" width="320" x="4230" y="10610" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="17COZjUxsdjPW44unaZR-3" edge="1" parent="1" source="state-final-outsiders" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.691;entryY=0.013;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-visitor">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
