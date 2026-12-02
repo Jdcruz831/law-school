@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="6536" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="7583" dy="1385" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6629,15 +6629,6 @@
             <mxGeometry height="140" width="360" x="-3400" y="9900" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="ZmdBmaocXjaAovlzx6UU-3" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-field">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="ZmdBmaocXjaAovlzx6UU-4" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-impossible">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="ZmdBmaocXjaAovlzx6UU-5" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-obstacle">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal preemption&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;i&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Supremacy Clause &amp;nbsp;&lt;/span&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Valid federal law renders state law unenforceable to the extent it occupies the relevant field, or conflicts with state law.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-preempt-gate">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="100" width="365" x="-1245" y="9900" as="geometry" />
@@ -6786,19 +6777,6 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="state-rework-edge-obstacle-pge-obstacle" edge="1" parent="1" source="state-final-obstacle" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-pge-obstacle" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;What is displaced, and how far?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Apply the supported theory to the challenged rule&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;If preempted:&lt;/b&gt; state law is unenforceable to the extent displaced. Identify the provision or application that conflicts.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;If not preempted:&lt;/b&gt; continue with federal immunity, commerce and any other triggered limits. No preemption does not mean automatic validity.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-scope">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="220" width="440" x="-1245" y="11380" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Preemption or commandeering?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Federal rule for private actors vs. command to states&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Valid federal regulation can displace contrary state law. Congress may not simply order a state legislature to enact / retain a rule or state officers to administer a federal program.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;States may decline assistance or repeal their own prohibitions; they may not nullify federal law or obstruct federal operations. Use the Congress branch.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 304–307; congressional anti-commandeering cross-reference. Authority: https://www.law.cornell.edu/supremecourt/text/16-476" link="https://www.law.cornell.edu/supremecourt/text/16-476" id="state-final-commandeer">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="230" width="440" x="-1245" y="11700" as="geometry" />
-          </mxCell>
-        </object>
-        <mxCell id="state-rework-edge-scope-commandeer" edge="1" parent="1" source="state-final-scope" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-commandeer" value="If federal law commands the State">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Congressional authorization&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Prudential Insurance v. Benjamin&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress may authorize a state burden or discrimination that the dormant Commerce Clause would otherwise forbid.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;b&gt;Within the authorization:&lt;/b&gt; no dormant-Commerce-Clause bar. &lt;b&gt;Otherwise:&lt;/b&gt; apply the tests below.&lt;/p&gt;" tooltip="Joondeph (2026), 310–311; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/467/82" id="state-final-exception">
@@ -7043,6 +7021,15 @@
               <mxPoint x="4140" y="12632.5" />
             </Array>
           </mxGeometry>
+        </mxCell>
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-3" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-field">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-4" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-impossible">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-5" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-obstacle">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
