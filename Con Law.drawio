@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="5078" dy="462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5199" dy="458" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5202,7 +5202,7 @@
         <mxCell id="HIhWg0T9BdZQiPypQVWZ-10" edge="1" parent="1" source="congress-final-start" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="congress-final-reconstruction">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:21px;&quot;&gt;&lt;b&gt;&lt;u&gt;Congressional branch&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;div style=&quot;font-size:16px;line-height:1.3;&quot;&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;Can Congress regulate this?&lt;/p&gt;&lt;/div&gt;" tooltip="Adapted from the existing Can Congress Regulate tab. Joondeph, Constitutional Law: Structure and Principles (2026), chapters 8–12, pp. 121–218. Case links open authoritative opinions. Quotation marks identify verbatim excerpts; other text summarizes." id="congress-final-start">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:21px;&quot;&gt;&lt;b&gt;&lt;u&gt;Legislative branch&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;div style=&quot;font-size:16px;line-height:1.3;&quot;&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;Can Congress regulate this?&lt;/p&gt;&lt;/div&gt;" tooltip="Adapted from the existing Can Congress Regulate tab. Joondeph, Constitutional Law: Structure and Principles (2026), chapters 8–12, pp. 121–218. Case links open authoritative opinions. Quotation marks identify verbatim excerpts; other text summarizes." id="congress-final-start">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#CDEBDD;fontColor=#151719;strokeColor=#719D87;strokeWidth=2.5;" vertex="1">
             <mxGeometry height="115" width="280" x="-1265" y="4400" as="geometry" />
           </mxCell>
@@ -5317,7 +5317,7 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Homegrown wheat affects demand&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Wickard v. Filburn (1942)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Wheat grown for home use substitutes for purchases in the market.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;The farmer’s small contribution did not exempt him: similar production, taken together, affected market demand.&lt;/p&gt;" tooltip="317 U.S. 111, 127–129; Joondeph pp. 141–142." link="https://supreme.justia.com/cases/federal/us/317/111/" linkTarget="_blank" id="congress-final-wickard">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="150" width="350" x="-1970" y="6165" as="geometry" />
+            <mxGeometry height="150" width="350" x="-1820" y="6280" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Guns near schools: nexus too remote&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;United States v. Lopez (1995)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The original school-zone gun law regulated possession, with no case-specific interstate-commerce element.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0;&quot;&gt;Crime costs → impaired education → lower productivity supplied no meaningful stopping point.&lt;/p&gt;" tooltip="514 U.S. 549, 561–568; Joondeph pp. 143–150." link="https://supreme.justia.com/cases/federal/us/514/549/" linkTarget="_blank" id="congress-final-lopez">
@@ -5335,7 +5335,7 @@
             <mxGeometry height="170" width="400" x="-1400" y="6280" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="congress-edge-economic-wickard" edge="1" parent="1" source="congress-final-economic" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="congress-final-wickard" value="">
+        <mxCell id="congress-edge-economic-wickard" edge="1" parent="1" source="congress-final-scheme" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="congress-final-wickard" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="congress-edge-noneconomic-lopez" edge="1" parent="1" source="congress-final-noneconomic" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="congress-final-lopez" value="">
