@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="6093" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="6536" dy="801" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6626,12 +6626,21 @@
         </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;1. Federal immunity&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[1] Discrimination&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[2] Direct Regulation&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;[3] State liability for federal action&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 285–292; reorganized from the Constitution-tab outline." id="state-final-federal">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-3400" y="9900" as="geometry" />
+            <mxGeometry height="140" width="360" x="-3400" y="9900" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;2. Federal preemption?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article VI · displacement by valid federal law&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Does valid federal law displace this state or local rule?&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Test &lt;b&gt;express, field, impossibility and obstacle&lt;/b&gt; preemption as supported by the facts. These are branches of one main inquiry.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-preempt-gate">
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-3" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-field">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-4" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-impossible">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ZmdBmaocXjaAovlzx6UU-5" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-obstacle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal preemption&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;i&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;Supremacy Clause &amp;nbsp;&lt;/span&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Valid federal law renders state law unenforceable to the extent it occupies the relevant field, or conflicts with state law.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-preempt-gate">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-1245" y="9900" as="geometry" />
+            <mxGeometry height="100" width="365" x="-1245" y="9900" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;3. Interstate commerce?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Article I, §8 · dormant Commerce Clause&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Does the law discriminate against interstate commerce or impose an undue interstate burden?&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;This is an &lt;b&gt;independent limit even without federal legislation&lt;/b&gt;. Check authorization and market participation, then classify the measure.&lt;/p&gt;" tooltip="Joondeph (2026), 309–338; reorganized from the Constitution-tab outline." id="state-final-commerce">
@@ -6730,79 +6739,44 @@
         <mxCell id="state-rework-edge-officer-neagle" edge="1" parent="1" source="state-final-officer" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-neagle" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Identify the federal rule and state measure&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Text · valid authority · intended scope&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Locate the federal statute, treaty or valid regulation. Identify the precise state rule and conduct affected.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Read preemption and savings clauses. More than one theory may apply; federal permission does not automatically forbid additional state limits.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-preemption">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-1245" y="10260" as="geometry" />
-          </mxCell>
-        </object>
-        <mxCell id="state-rework-edge-preempt-gate-preemption" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-preemption" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Express preemption&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Does the statute expressly displace this rule?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Apply the clause’s actual language to the state measure.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Check its subjects, exceptions and savings provisions. An express clause does not eliminate the need to consider other supported theories.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-express">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-2100" y="10620" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Field preemption&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Has Congress occupied the relevant field?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Federal regulation may leave no room for state supplementation in the occupied field.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Define the field narrowly and accurately: regulating one aspect of an industry does not automatically occupy the entire industry.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-field">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-1530" y="10620" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Impossibility conflict&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Can a regulated person comply with both laws?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;State law yields where compliance with both federal and state requirements is impossible.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A federal license that permits an activity is not necessarily a command to undertake it.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-impossible">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-960" y="10620" as="geometry" />
-          </mxCell>
-        </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Obstacle conflict&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Does state law frustrate federal objectives?&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Read the federal scheme as a whole to identify Congress’s actual purposes.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Account for the state authority Congress preserved. A broad federal goal does not demand pursuit at every cost.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-obstacle">
-          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
-            <mxGeometry height="210" width="440" x="-390" y="10620" as="geometry" />
-          </mxCell>
-        </object>
-        <mxCell id="state-rework-edge-preemption-express" edge="1" parent="1" source="state-final-preemption" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-express" value="">
+        <mxCell id="state-rework-edge-preempt-gate-preemption" edge="1" parent="1" source="state-final-preempt-gate" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="state-final-express" value="">
           <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-1025" y="10550" />
-              <mxPoint x="-1880" y="10550" />
-            </Array>
+            <mxPoint x="-1062.5" y="10140" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="state-rework-edge-preemption-field" edge="1" parent="1" source="state-final-preemption" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-field" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-1025" y="10550" />
-              <mxPoint x="-1310" y="10550" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-rework-edge-preemption-impossible" edge="1" parent="1" source="state-final-preemption" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-impossible" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-1025" y="10550" />
-              <mxPoint x="-740" y="10550" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="state-rework-edge-preemption-obstacle" edge="1" parent="1" source="state-final-preemption" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-obstacle" value="">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-1025" y="10550" />
-              <mxPoint x="-170" y="10550" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Express preemption&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The valid federal law expressly replaces state law in its language.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-express">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="85" width="310" x="-1630" y="10230" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Field preemption&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Federal regulation may leave no room for state supplementation in the occupied field. Congress&#39;s legislation occupies the entire field or regulation and there is inherently no room for state law.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-field">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="95" width="400" x="-1560" y="10390" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Impossibility conflict&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;State law yields where compliance with both federal and state requirements is impossible.&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-impossible">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="85" width="330" x="-1090" y="10372.5" as="geometry" />
+          </mxCell>
+        </object>
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Obstacle conflict&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;State law is preempted to the extent it frustrates the purposes and objectives Congress’s.&lt;br&gt;&lt;/p&gt;" tooltip="Joondeph (2026), 292–307; reorganized from the Constitution-tab outline." id="state-final-obstacle">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
+            <mxGeometry height="95" width="300" x="-590" y="10320" as="geometry" />
+          </mxCell>
+        </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Nuclear safety was the occupied field&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Federal law occupied nuclear-safety regulation, but preserved state authority over economic need, reliability and rates.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California’s construction restriction addressed the economic consequences of unresolved waste disposal. The Court accepted that economic purpose.&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="250" width="440" x="-1530" y="10960" as="geometry" />
+            <mxGeometry height="150" width="360" x="-1580" y="10570" as="geometry" />
           </mxCell>
         </object>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Federal permission was not a command&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;A federal license permitted construction of a nuclear plant; it did not require the utility to build one.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California’s additional economic restriction therefore did not make compliance with federal and state law impossible.&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge-impossible">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="250" width="440" x="-960" y="10960" as="geometry" />
+            <mxGeometry height="160" width="420" x="-1120" y="10560" as="geometry" />
           </mxCell>
         </object>
-        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Promotion of nuclear power had limits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress promoted nuclear power while preserving state economic regulation of utilities.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;California’s restriction did not frustrate the federal scheme merely because it slowed construction. Congress had not made nuclear development an overriding goal at every cost.&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge-obstacle">
+        <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Promotion of nuclear power had limits&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;PG&amp;amp;E v. State Energy (1983)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Congress promoted nuclear power and California’s restriction did not frustrate the federal scheme merely because it slowed construction.&amp;nbsp;&lt;/p&gt;" tooltip="Joondeph (2026), PG&amp;E, Ch. 16; reorganized from the Constitution-tab outline." link="https://www.law.cornell.edu/supremecourt/text/461/190" id="state-final-pge-obstacle">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
-            <mxGeometry height="250" width="440" x="-390" y="10960" as="geometry" />
+            <mxGeometry height="130" width="360" x="-605" y="10540" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="state-rework-edge-field-pge" edge="1" parent="1" source="state-final-field" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-pge" value="">
@@ -6819,15 +6793,6 @@
             <mxGeometry height="220" width="440" x="-1245" y="11380" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="state-rework-edge-preemption-scope" edge="1" parent="1" source="state-final-preemption" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state-final-scope" value="After the relevant theories">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="180" y="10365" />
-              <mxPoint x="180" y="11290" />
-              <mxPoint x="-1025" y="11290" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:19px;&quot;&gt;&lt;b&gt;Preemption or commandeering?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Federal rule for private actors vs. command to states&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Valid federal regulation can displace contrary state law. Congress may not simply order a state legislature to enact / retain a rule or state officers to administer a federal program.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;States may decline assistance or repeal their own prohibitions; they may not nullify federal law or obstruct federal operations. Use the Congress branch.&lt;/p&gt;" tooltip="Guide: Can State or Local Government Act?; Joondeph (2026), 304–307; congressional anti-commandeering cross-reference. Authority: https://www.law.cornell.edu/supremecourt/text/16-476" link="https://www.law.cornell.edu/supremecourt/text/16-476" id="state-final-commandeer">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="230" width="440" x="-1245" y="11700" as="geometry" />
