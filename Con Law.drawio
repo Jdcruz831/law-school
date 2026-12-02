@@ -6816,9 +6816,6 @@
             <mxGeometry height="130" width="380" x="1560" y="11250" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="9mXKGndhPmOjMILS_YfL-6" edge="1" parent="1" source="state-final-pike" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-kassel">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <object label="&lt;p style=&quot;text-align:center;margin:5px 7px 0;font-size:19px;&quot;&gt;&lt;b&gt;Nondiscriminatory: undue burden?&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;font-size:14px;&quot;&gt;&lt;i&gt;Pike balancing&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:8px 0;&quot;&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;A nondiscriminatory state law serving a (1)&amp;nbsp;&lt;b&gt;legitimate local interest&lt;/b&gt; is unconstitutional if its (2)&amp;nbsp;&lt;b&gt;burden on interstate commerce&lt;/b&gt; is clearly (3)&amp;nbsp;&lt;b&gt;excessive in relation to its putative local benefits.&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;Consider:&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;- The nature and magnitude of the interstate burden.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;- The asserted local benefits and evidence supporting them.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;- Whether incompatible state requirements obstruct interstate transportation.&lt;/p&gt;&lt;p style=&quot;margin:0 10px 8px;&quot;&gt;- Whether the interest could be served with less interference.&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" tooltip="Joondeph (2026), pp. 327–330. Textbook framework." link="https://www.law.cornell.edu/supremecourt/text/397/137" id="state-final-pike">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#F4D6E4;fontColor=#151719;strokeColor=#B5849C;" vertex="1">
             <mxGeometry height="240" width="500" x="2400" y="11390" as="geometry" />
@@ -6908,6 +6905,9 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="state-split-edge-strict-philly" edge="1" parent="1" source="state-final-strict" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=14;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-philly" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9mXKGndhPmOjMILS_YfL-6" edge="1" parent="1" source="state-final-pike" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="state-final-kassel">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
