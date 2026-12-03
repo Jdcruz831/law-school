@@ -4926,7 +4926,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ju4cpsp61Ld_7xBZFTr3" name="Con Law Final">
-    <mxGraphModel dx="5978" dy="964" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5243" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5805,6 +5805,9 @@
             <mxGeometry height="190" width="410" x="2060" y="7830" as="geometry" />
           </mxCell>
         </object>
+        <mxCell id="B-iiw3PmbQpUCOr8OKLo-8" edge="1" parent="1" source="executive-final-slaughter" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="B-iiw3PmbQpUCOr8OKLo-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;Principal officer can always be removed&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Slaughter (2026)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;The Court invalidated the FTC commissioners’ removal protection. Their executive power required presidential accountability.&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 257; updated primary authority, June 29, 2026. Authority: https://supreme.justia.com/cases/federal/us/609/25-332/" link="https://supreme.justia.com/cases/federal/us/609/25-332/" id="executive-final-slaughter">
           <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
             <mxGeometry height="120" width="380" x="3030" y="7760" as="geometry" />
@@ -6720,6 +6723,11 @@
         <mxCell id="state-polish-edge-attainder-lovett" edge="1" parent="1" source="state-final-attainder" style="edgeStyle=none;rounded=0;html=1;endArrow=classic;endFill=1;fontFamily=Helvetica;fontSize=12;strokeWidth=1.5;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="state-final-lovett" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <object label="&lt;p style=&quot;text-align: center; margin: 4px 5px 0px;&quot;&gt;&lt;span style=&quot;font-size: 19px;&quot;&gt;&lt;b&gt;Federal Reserve governors&lt;/b&gt;&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 5px 0;font-size:14px;&quot;&gt;&lt;i&gt;Trump v. Cook (2026)&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;margin:7px 0;&quot;&gt;&lt;p style=&quot;margin:0 8px 7px;&quot;&gt;Narrow exception and can require good cause&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0 8px 0px;&quot;&gt;&lt;br&gt;&lt;/p&gt;" tooltip="Guide: Can the Executive Act?; Joondeph (2026), 257; updated primary authority, June 29, 2026. Authority: https://supreme.justia.com/cases/federal/us/609/25-332/" link="https://supreme.justia.com/cases/federal/us/609/25-332/" id="B-iiw3PmbQpUCOr8OKLo-7">
+          <mxCell parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;fontSize=12;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" vertex="1">
+            <mxGeometry height="120" width="380" x="3210" y="7940" as="geometry" />
+          </mxCell>
+        </object>
       </root>
     </mxGraphModel>
   </diagram>
