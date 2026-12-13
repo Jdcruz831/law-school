@@ -2336,6 +2336,24 @@
         <mxCell id="pcj-final-10" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Funding cardholder rewards&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;A payment network can use merchant fees to fund rewards that attract cardholders and generate sales for merchants. Ohio v. American Express Co., 585 U.S. 529 (2018). The plaintiffs in Amex failed at step one.&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Here, [network] uses [fee] to fund [reward]. [Evidence] shows whether the reward attracts more cardholders or transactions. The network must explain how [challenged rule] helps deliver that benefit.&lt;/p&gt;" vertex="1">
           <mxGeometry height="220" width="480" x="2610" y="4680" as="geometry" />
         </mxCell>
+        <mxCell id="effect-defense-51-4" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-51" target="pcj-final-4" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#5984AF;strokeWidth=2;endArrow=open;endFill=0;exitX=1;exitY=0.4;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="3440" y="3172" /><mxPoint x="3440" y="4110" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="effect-defense-55-5" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-55" target="pcj-final-5" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#5984AF;strokeWidth=2;endArrow=open;endFill=0;exitX=0.65;exitY=1;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2866.25" y="3600" /><mxPoint x="800" y="3600" /><mxPoint x="800" y="4430" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="effect-defense-57-6" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-57" target="pcj-final-6" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#5984AF;strokeWidth=2;endArrow=open;endFill=0;exitX=0.65;exitY=1;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1511.75" y="3645" /><mxPoint x="3380" y="3645" /><mxPoint x="3380" y="4430" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="effect-defense-59-9" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-59" target="pcj-final-9" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#5984AF;strokeWidth=2;endArrow=open;endFill=0;exitX=0.38;exitY=1;exitPerimeter=0;entryX=0.29;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="1820.1" y="4560" /><mxPoint x="2229.2" y="4560" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="effect-defense-61-10" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-61" target="pcj-final-10" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=6 4;strokeColor=#5984AF;strokeWidth=2;endArrow=open;endFill=0;exitX=0.6;exitY=1;exitPerimeter=0;entryX=0.4;entryY=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="2341" y="4625" /><mxPoint x="2802" y="4625" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="effect-defense-key" parent="1" value="Dashed arrows show possible justifications for the restraint." style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontStyle=2;" vertex="1">
+          <mxGeometry x="1870" y="3730" width="410" height="35" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
