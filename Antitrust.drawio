@@ -2051,7 +2051,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="kudpSao0JF7vp6t4B1Ag" name="Final">
-    <mxGraphModel dx="2042" dy="1803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1678" dy="1588" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -3072,8 +3072,8 @@
         <mxCell id="merger-link-hhi-rebuttal" edge="1" parent="1" source="merger-final-hhi" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="merger-final-hhi-rebuttal" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="merger-final-hhi-rebuttal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Rebutting the HHI presumption · General Dynamics&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;The merging firms can rebut the structural presumption by showing that current market shares overstate the target’s ability to compete for future sales. Most of United Electric’s remaining coal was already committed to long-term contracts, leaving little available for new bids. &lt;i&gt;United States v. General Dynamics Corp.&lt;/i&gt;, 415 U.S. 486, 497–504 (1974).&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, the HHI figures support the presumption, but [target] has only [available capacity] to compete for [new sales] because [existing commitments or other limits]. Its current share therefore overstates the competition the merger would eliminate.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="210" width="490" x="20310" y="1372.5" as="geometry" />
+        <mxCell id="merger-final-hhi-rebuttal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Rebutting the presumption · General Dynamics&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;The merging firms can rebut the structural presumption by showing that current market shares overstate the target’s ability to compete for future sales.&amp;nbsp;&lt;i&gt;United States v. General Dynamics Corp.&lt;/i&gt;, 415 U.S. 486, 497–504 (1974).&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Similar to General Dynamics where Most of United Electric’s remaining coal was already committed to long-term contracts [&lt;b&gt;similar unique market rebuttal&lt;/b&gt;]&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;The HHI figures support the presumption, but [&lt;b&gt;firm&lt;/b&gt;] [&lt;b&gt;similar unique market rebuttal&lt;/b&gt;] Therefor, Its current share therefore overstates the competition the merger would eliminate.&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="210" width="490" x="20220" y="1420" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
