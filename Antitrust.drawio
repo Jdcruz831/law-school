@@ -2792,7 +2792,7 @@
         <mxCell id="merger-link-shelf-plant" edge="1" parent="1" source="merger-final-shelf" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#DF791E;strokeWidth=2.5;endArrow=open;endFill=0;" target="merger-final-plant" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="merger-final-root" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Mergers&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;i&gt;The purposed merger between &amp;nbsp;[A] and [B] [would/ would not] [substantially to lessen competition/ tend to create a monopoly] because of [effect].&amp;nbsp;&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Section 7 of the Clayton Act, 15 U.S.C. § 18, prohibits direct or indirect acquisitions where the effect of the acquisition may be substantially to lessen competition or tend to create a monopoly in any line of commerce.&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;Under § 7, the court first defines the relevant product and geographic markets. Then determines whether the acquisition is horizontal because the parties compete in that same market, or vertical because they stand in a supplier customer relationship. &lt;i&gt;Brown Shoe Co. v. United States.&lt;/i&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="merger-final-root" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Mergers&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;i&gt;The purposed merger between &amp;nbsp;[A] and [B] [would/ would not] [substantially to lessen competition/ tend to create a monopoly] because of [effect].&amp;nbsp;&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Section 7 of the Clayton Act, prohibits direct or indirect acquisitions where the effect of the acquisition may be substantially to lessen competition or tend to create a monopoly in any line of commerce.&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;Under § 7, the court first defines the relevant product and geographic markets. Then determines whether the acquisition is horizontal because the parties compete in that same market, or vertical because they stand in a supplier customer relationship. &lt;i&gt;Brown Shoe Co. v. United States.&lt;/i&gt;&lt;/p&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="201.25" width="512.5" x="20767.5" y="-261.25" as="geometry" />
         </mxCell>
         <mxCell id="merger-final-market" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Market Definition&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;The relevant market has two aspects (1) the product market, and (2) the geographic market.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
@@ -2813,11 +2813,11 @@
         <mxCell id="merger-final-classify" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Both Horizontal and vertical effects.&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Under § 7, the court defines the relevant product and geographic markets. Then determines whether the acquisition is horizontal because the parties compete in that same market, or vertical because they stand in a supplier customer relationship. &lt;i&gt;Brown Shoe Co. v. United States.&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;i&gt;&lt;b&gt;&lt;u&gt;Both&lt;/u&gt;&lt;/b&gt;:&amp;nbsp;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;A merger has a horizontal aspect when the parties compete in the same relevant market and a vertical aspect when it combines a supplier with a customer. When both relationships exist, the court analyzes the competitive effects of each separately under § 7. Brown Shoe Co. v. United States.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [A] and [B] both sell [product] in [area] and thus the elimination of [B] would result in a horizontal merger.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Separately, [A] supplies [input] to [B], so the merger is also vertical to the extent it combines an upstream supplier with its downstream customer.&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236.25" width="535" x="20752.5" y="703.75" as="geometry" />
         </mxCell>
-        <mxCell id="merger-final-horizontal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Horizontal merger presumption.&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A merger between horizontal competitors is presumptively anti-competitive under § 7 if the combined firm would control an undue share of the relevant market and the merger would significantly increase concentration in that market. &lt;i&gt;United States v. Phila. Nat’l Bank.&amp;nbsp;&lt;/i&gt;The parties may rebut the presumption. &lt;i&gt;Id&lt;/i&gt;.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="126.25" width="432.5" x="19667.5" y="1123.75" as="geometry" />
+        <mxCell id="merger-final-horizontal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Horizontal merger presumption.&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A merger between horizontal competitors is presumptively anti-competitive under § 7 if the combined firm would control an undue share of the relevant market and the merger would significantly increase concentration in that market. &lt;i&gt;United States v. Phila. Nat’l Bank.&amp;nbsp;&lt;/i&gt;The parties may rebut the presumption. &lt;i&gt;Id&lt;/i&gt;.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [A] and [B] both sell [product] in [area] and thus the elimination of [B] would result in a horizontal merger.&lt;br&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="166.25" width="432.5" x="19667.5" y="1123.75" as="geometry" />
         </mxCell>
-        <mxCell id="merger-final-vertical" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Vertical merger foreclosure.&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;When a supplier acquires a downstream buyer, or vice versa, § 7 requires evidence that the merger is likely to substantially lessen competition.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;A threat to withhold a key input can raise rivals’ costs if the merger makes that threat credible and increases the supplier’s bargaining leverage. United States v. AT&amp;amp;T, Inc., 916 F.3d 1029, 1032–34, 1038–40 (D.C. Cir. 2019).&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [A] supplies [input], which [B] and its rivals use to sell [product].&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Rivals could obtain an alternative from [source] at [cost or delay]. If [A] withheld supply, [B] would gain [diverted profit], while [A] would lose [upstream profit]. That tradeoff makes the threat [credible/implausible], so the merger is [likely/unlikely] to raise rivals’ costs enough to [effect on price, output, or quality].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="225" width="510" x="21867.5" y="1118.75" as="geometry" />
+        <mxCell id="merger-final-vertical" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Vertical merger foreclosure.&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;When a supplier acquires a downstream buyer, or vice versa, § 7 requires evidence that the merger is likely to substantially lessen competition. &lt;i&gt;Section 7 of the Clayton Act&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;Here&lt;i&gt;,&lt;/i&gt; [&lt;b&gt;A&lt;/b&gt;] supplies [&lt;b&gt;Product&lt;/b&gt;] to [&lt;b&gt;B&lt;/b&gt;], so the merger is vertical.&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="151.25" width="412.5" x="21867.5" y="1118.75" as="geometry" />
         </mxCell>
         <mxCell id="9OdJfbRxrPWhDyjsQn5p-1" edge="1" parent="1" source="merger-final-effects" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="merger-final-rebut">
           <mxGeometry relative="1" as="geometry" />
@@ -3080,116 +3080,186 @@
         <mxCell id="merger-eff-supply-link" edge="1" parent="1" source="merger-final-verticaltest" style="edgeStyle=none;rounded=0;html=1;dashed=0;" target="merger-eff-supply" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="final-check-rem-edge" edge="1" parent="1" source="final-check-root" target="final-check-rem" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="26892.5" y="-27.5"/><mxPoint x="24717.5" y="-27.5"/></Array></mxGeometry>
+        <mxCell id="final-check-rem-edge" edge="1" parent="1" source="final-check-root" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-rem" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29372.5" y="462.5" />
+              <mxPoint x="27197.5" y="462.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-injury-edge" edge="1" parent="1" source="final-check-rem" target="final-check-injury" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="24717.5" y="298.5"/><mxPoint x="23847.5" y="298.5"/></Array></mxGeometry>
+        <mxCell id="final-check-injury-edge" edge="1" parent="1" source="final-check-rem" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-injury" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="27197.5" y="788.5" />
+              <mxPoint x="26327.5" y="788.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-bowling-edge" edge="1" parent="1" source="final-check-injury" target="final-check-bowling" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        <mxCell id="final-check-bowling-edge" edge="1" parent="1" source="final-check-injury" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-bowling" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="final-check-order-edge" edge="1" parent="1" source="final-check-rem" target="final-check-order" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        <mxCell id="final-check-order-edge" edge="1" parent="1" source="final-check-rem" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-order" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="final-check-struct-edge" edge="1" parent="1" source="final-check-order" target="final-check-struct" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="24717.5" y="625"/><mxPoint x="24427.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-struct-edge" edge="1" parent="1" source="final-check-order" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-struct" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="27197.5" y="1115" />
+              <mxPoint x="26907.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-conduct-edge" edge="1" parent="1" source="final-check-order" target="final-check-conduct" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="24717.5" y="625"/><mxPoint x="25007.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-conduct-edge" edge="1" parent="1" source="final-check-order" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-conduct" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="27197.5" y="1115" />
+              <mxPoint x="27487.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-criminal-edge" edge="1" parent="1" source="final-check-rem" target="final-check-criminal" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="24717.5" y="298.5"/><mxPoint x="25587.5" y="298.5"/></Array></mxGeometry>
+        <mxCell id="final-check-criminal-edge" edge="1" parent="1" source="final-check-rem" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-criminal" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="27197.5" y="788.5" />
+              <mxPoint x="28067.5" y="788.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-ip-edge" edge="1" parent="1" source="final-check-root" target="final-check-ip" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="26892.5" y="-27.5"/><mxPoint x="27182.5" y="-27.5"/></Array></mxGeometry>
+        <mxCell id="final-check-ip-edge" edge="1" parent="1" source="final-check-root" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-ip" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29372.5" y="462.5" />
+              <mxPoint x="29662.5" y="462.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-power-edge" edge="1" parent="1" source="final-check-ip" target="final-check-power" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="27182.5" y="298.5"/><mxPoint x="26167.5" y="298.5"/></Array></mxGeometry>
+        <mxCell id="final-check-power-edge" edge="1" parent="1" source="final-check-ip" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-power" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29662.5" y="788.5" />
+              <mxPoint x="28647.5" y="788.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-drug-edge" edge="1" parent="1" source="final-check-power" target="final-check-drug" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        <mxCell id="final-check-drug-edge" edge="1" parent="1" source="final-check-power" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-drug" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="final-check-refusal-edge" edge="1" parent="1" source="final-check-ip" target="final-check-refusal" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="27182.5" y="298.5"/><mxPoint x="27037.5" y="298.5"/></Array></mxGeometry>
+        <mxCell id="final-check-refusal-edge" edge="1" parent="1" source="final-check-ip" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-refusal" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29662.5" y="788.5" />
+              <mxPoint x="29517.5" y="788.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-kodak-edge" edge="1" parent="1" source="final-check-refusal" target="final-check-kodak" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="27037.5" y="625"/><mxPoint x="26747.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-kodak-edge" edge="1" parent="1" source="final-check-refusal" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-kodak" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29517.5" y="1115" />
+              <mxPoint x="29227.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-csu-edge" edge="1" parent="1" source="final-check-refusal" target="final-check-csu" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="27037.5" y="625"/><mxPoint x="27327.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-csu-edge" edge="1" parent="1" source="final-check-refusal" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-csu" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29517.5" y="1115" />
+              <mxPoint x="29807.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-agreement-edge" edge="1" parent="1" source="final-check-ip" target="final-check-agreement" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="27182.5" y="298.5"/><mxPoint x="28197.5" y="298.5"/></Array></mxGeometry>
+        <mxCell id="final-check-agreement-edge" edge="1" parent="1" source="final-check-ip" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-agreement" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29662.5" y="788.5" />
+              <mxPoint x="30677.5" y="788.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-pay-edge" edge="1" parent="1" source="final-check-agreement" target="final-check-pay" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="28197.5" y="625"/><mxPoint x="27907.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-pay-edge" edge="1" parent="1" source="final-check-agreement" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-pay" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30677.5" y="1115" />
+              <mxPoint x="30387.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-territory-edge" edge="1" parent="1" source="final-check-agreement" target="final-check-territory" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="28197.5" y="625"/><mxPoint x="28487.5" y="625"/></Array></mxGeometry>
+        <mxCell id="final-check-territory-edge" edge="1" parent="1" source="final-check-agreement" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-territory" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30677.5" y="1115" />
+              <mxPoint x="30967.5" y="1115" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-finish-edge" edge="1" parent="1" source="final-check-root" target="final-check-finish" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="26892.5" y="-27.5"/><mxPoint x="29067.5" y="-27.5"/></Array></mxGeometry>
+        <mxCell id="final-check-finish-edge" edge="1" parent="1" source="final-check-root" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-finish" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="29372.5" y="462.5" />
+              <mxPoint x="31547.5" y="462.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="final-check-evidence-edge" edge="1" parent="1" source="final-check-finish" target="final-check-evidence" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
-          <mxGeometry relative="1" as="geometry"></mxGeometry>
+        <mxCell id="final-check-evidence-edge" edge="1" parent="1" source="final-check-finish" style="rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="final-check-evidence" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="final-check-root" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Final Checks&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Start with the call of the question. If the facts involve intellectual property, apply the relevant IP rule when deciding liability. If the question asks for relief, identify the claimant, the injury, and the order or award that would address it.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [party] challenges [conduct or acquisition] under [statute] and seeks [relief] for [specific competitive harm].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="150" width="495" x="26645" y="-260" as="geometry" />
+          <mxGeometry height="150" width="495" x="29125" y="230" as="geometry" />
         </mxCell>
         <mxCell id="final-check-rem" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Remedies&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Who is seeking relief, for what injury, and at what stage? A civil case may end in a consent decree or a litigated judgment. Choose the remedy that addresses the competitive harm shown.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, &lt;b&gt;[a private plaintiff / the government]&lt;/b&gt; seeks &lt;b&gt;[damages / an injunction]&lt;/b&gt; because [identify the harm or threat].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="172" width="495" x="24470" y="55" as="geometry" />
+          <mxGeometry height="172" width="495" x="26950" y="545" as="geometry" />
         </mxCell>
         <mxCell id="final-check-injury" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Private damages · Clayton Act § 4&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A private plaintiff must prove injury to business or property caused by the feature that makes the conduct anticompetitive. A successful plaintiff recovers three times the damages sustained. &lt;i&gt;15 U.S.C. § 15(a). Brunswick Corp. v. Pueblo Bowl-O-Mat, Inc.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [plaintiff] lost [amount or sales] because [conduct] harmed competition by [mechanism]. The loss &lt;b&gt;[does / does not]&lt;/b&gt; flow from that harm because [causal link].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="23600" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="26080" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-bowling" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Lost profits · Brunswick&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;The acquisitions kept rival bowling centers open. Pueblo claimed the profits it would have earned if those centers had closed. Continued rivalry caused that loss, so it could not support treble damages. &lt;i&gt;Brunswick.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [rival] lost sales because &lt;b&gt;[customers had another choice / the defendant used market power to block access to customers or suppliers]&lt;/b&gt;. That distinction &lt;b&gt;[defeats / supports]&lt;/b&gt; antitrust injury because [competitive effect].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="23600" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="26080" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-order" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Injunctive relief&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A court may prevent recurrence and eliminate the consequences of a violation. The order may reach related practices if that scope reasonably serves those ends. A private plaintiff seeking an injunction must show threatened antitrust injury. &lt;i&gt;Nat’l Soc’y of Pro. Eng’rs v. United States. Clayton Act § 16, 15 U.S.C. § 26.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [practice] caused or threatens [harm]. An order requiring [specific change] would restore competition by [mechanism].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="24470" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="26950" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-struct" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Structural relief · du Pont&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A court can block a proposed merger or require divestiture after closing. Divestiture is a preferred remedy for an unlawful acquisition when separating the assets will restore competition. &lt;i&gt;United States v. E.I. du Pont de Nemours &amp; Co.&lt;/i&gt; (1961).&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [buyer] would acquire [assets, personnel, and rights]. It &lt;b&gt;[could / could not]&lt;/b&gt; operate as an independent rival because [facts]. That &lt;b&gt;[would / would not]&lt;/b&gt; restore the competition lost through the merger.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="24180" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="26660" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-conduct" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Conduct relief · Microsoft&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A conduct order can remove contractual restrictions or require access on specified terms. The Microsoft decree freed computer manufacturers to promote competing software and required disclosure of certain interfaces and protocols. &lt;i&gt;United States v. Microsoft Corp.&lt;/i&gt; (final judgment).&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, ending [restriction] would let [rival] reach [customers]. Compliance could be verified by [measure]. If divestiture leaves [specific obstacle], explain whether a conduct term is also needed.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="24760" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="27240" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-criminal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Criminal enforcement&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;In a DOJ criminal Sherman Act prosecution, a convicted firm may be fined and a convicted individual may be fined or imprisoned. The class cartel example involves a criminal § 1 prosecution. &lt;i&gt;15 U.S.C. § 1.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, &lt;b&gt;[price fixing / bid rigging / market allocation]&lt;/b&gt; supports [criminal enforcement conclusion]. A private claimant seeking compensation must separately establish its own injury under Clayton Act § 4.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="25340" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="27820" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-ip" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Intellectual property and antitrust&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A patent gives its holder the right to exclude others from practicing the claimed invention. Identify what the patent covers, what conduct is challenged, and where the conduct affects competition. &lt;i&gt;35 U.S.C. § 154(a)(1).&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, the patent covers [invention or component]. The challenged conduct is &lt;b&gt;[unilateral refusal / agreement among firms]&lt;/b&gt;, affecting competition in [market].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="172" width="495" x="26935" y="55" as="geometry" />
+          <mxGeometry height="172" width="495" x="29415" y="545" as="geometry" />
         </mxCell>
         <mxCell id="final-check-power" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Does the patent holder have market power?&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Define the relevant market, identify practical substitutes, and assess entry barriers. Patent ownership alone does not establish market power. &lt;i&gt;Ill. Tool Works Inc. v. Indep. Ink, Inc.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, buyers &lt;b&gt;[can / cannot]&lt;/b&gt; turn to [alternative]. [Regulatory approval, time to enter, or evidence of actual switching] indicates that [firm] &lt;b&gt;[can / cannot]&lt;/b&gt; sustain a price increase.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="25920" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="28400" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-drug" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Allergy pill or only available cure?&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;In the class examples, patients could switch from Zyrtec to other allergy pills. A patented drug offering the only available cure faces a different constraint if approval takes years and no rival drug is in development.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [substitute] &lt;b&gt;[does / does not]&lt;/b&gt; meet the same need because [fact]. Entry within [time] is &lt;b&gt;[likely / unlikely]&lt;/b&gt; given [evidence]. Those facts &lt;b&gt;[support / weaken]&lt;/b&gt; an inference of power.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="25920" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="28400" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-refusal" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Unilateral refusal · § 2 justification&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;If the plaintiff shows exclusionary harm, address the asserted IP justification within the § 2 analysis. Identify the protected item, the use the patent holder refused, and the reach of the challenged policy. &lt;i&gt;Image Tech. Servs., Inc. v. Eastman Kodak Co.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [firm] invoked its right to exclude when [rival] sought [part or license]. Its policy also covered [items]. Apply the governing court’s approach below.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="26790" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="29270" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-kodak" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Ninth Circuit · Kodak&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A desire to exclude others from protected work is a presumptively valid business justification. The plaintiff may rebut it with evidence of pretext. Kodak withheld unpatented parts too, and its parts manager testified that patents played no role in the decision. &lt;i&gt;Image Tech. Servs.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [documents, testimony, or the policy’s breadth] &lt;b&gt;[supports / undermines]&lt;/b&gt; the claim that the patent actually motivated [refusal]. The justification &lt;b&gt;[holds / is rebutted]&lt;/b&gt; because [fact].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="26500" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="28980" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-csu" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Federal Circuit · CSU v. Xerox&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;For a unilateral refusal within the patent grant, the Federal Circuit generally declines to examine subjective motive. Check for conduct beyond the grant, fraud in obtaining the patent, sham litigation, or illegal tying if the facts raise it. &lt;i&gt;In re Indep. Serv. Orgs. Antitrust Litig.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [firm] refused to supply [patented item]. [Identify conduct within or beyond the grant, or facts supporting an exception]. Under &lt;i&gt;CSU&lt;/i&gt;, [conclusion].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="27080" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="29560" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-agreement" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Agreement among patent holders or challengers · § 1&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Identify what the parties agreed to restrict and select the § 1 standard for that restraint. The class examples distinguish a settlement delaying generic entry from a naked agreement dividing territories.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [parties] agreed to &lt;b&gt;[payment and entry date / geographic division]&lt;/b&gt;. The effect on rivalry is [mechanism], so apply [standard].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="27950" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="30430" y="860" as="geometry" />
         </mxCell>
         <mxCell id="final-check-pay" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Reverse-payment settlement · Actavis&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Apply the rule of reason when a brand pays a generic challenger to delay entry. A large unexplained payment may indicate market power and the purchase of delayed competition. Compare the payment with avoided litigation costs and fair value for services. &lt;i&gt;FTC v. Actavis, Inc.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [brand] paid [amount] for [delay]. [Costs or services] explain [amount]. The unexplained balance and [entry evidence] suggest [likely effect on prices or output]. Consider whether the firms could settle on an entry date without that payment.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="27660" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="30140" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-territory" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Geographic allocation among competitors&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;A naked horizontal agreement dividing territories is per se unlawful. Determine whether the patent holders would otherwise compete for the same customers and whether the restriction serves a genuine integration. &lt;i&gt;Palmer v. BRG of Ga., Inc.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [firms] agreed to license only in [assigned territories]. They &lt;b&gt;[would / would not]&lt;/b&gt; otherwise compete for [customers]. [Facts about integration] show why &lt;b&gt;[per se treatment / further analysis]&lt;/b&gt; is appropriate.&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="28240" y="685" as="geometry" />
+          <mxGeometry height="195" width="495" x="30720" y="1175" as="geometry" />
         </mxCell>
         <mxCell id="final-check-finish" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Final answer check&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Answer each subquestion using the statute, standard, and burden it calls for. Give each contested element a descriptive heading, cite the governing case, and tie a specific fact to the conclusion. &lt;i&gt;Final Class, slides 3–6.&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [party] &lt;b&gt;[satisfies / fails]&lt;/b&gt; [element] because [specific fact and its legal significance]. Therefore, [answer the question asked].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="172" width="495" x="28820" y="55" as="geometry" />
+          <mxGeometry height="172" width="495" x="31300" y="545" as="geometry" />
         </mxCell>
         <mxCell id="final-check-evidence" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#76608a;fontColor=#ffffff;strokeColor=#432D57;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;What additional evidence would change the result?&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;If the question asks for more evidence, identify the disputed element, the missing fact, and how either answer affects the outcome. Examples include switching data for market power, contemporaneous records for pretext, and buyer capability for divestiture.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;I would seek [specific evidence] to determine [disputed issue]. If it shows [finding], [consequence]. If it instead shows [contrary finding], [different consequence].&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="195" width="495" x="28820" y="370" as="geometry" />
+          <mxGeometry height="195" width="495" x="31300" y="860" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
