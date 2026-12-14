@@ -2055,6 +2055,30 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="merger-vertical-cross-0" edge="1" parent="1" source="merger-final-input" target="merger-final-markup" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.98;exitY=1;exitPerimeter=0;entryX=0.02;entryY=0;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Claimed savings on Turner programming">
+          <mxGeometry x="0.00" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-1" edge="1" parent="1" source="merger-final-input" target="merger-eff-innovation" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.25;exitY=1;exitPerimeter=0;entryX=0.9;entryY=0;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Claimed innovation in content delivery">
+          <mxGeometry x="0.00" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-2" edge="1" parent="1" source="merger-final-outlets" target="merger-final-rebut" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.1;exitY=1;exitPerimeter=0;entryX=0.9;entryY=0;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#DF791E;strokeWidth=2;endArrow=open;endFill=0;" value="No countervailing benefit shown">
+          <mxGeometry x="0.20" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-3" edge="1" parent="1" source="merger-vertical-coord-att" target="merger-final-rebut" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0;exitY=0.98;exitPerimeter=0;entryX=1;entryY=0.02;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Coordination unproved at trial">
+          <mxGeometry x="0.70" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-4" edge="1" parent="1" source="merger-vertical-coord-bottler" target="merger-final-plant" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.1;exitY=1;exitPerimeter=0;entryX=0.02;entryY=0;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Possible bottling economies of scale">
+          <mxGeometry x="0.20" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-5" edge="1" parent="1" source="merger-vertical-coord-bottler" target="merger-eff-supply" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.6;exitY=1;exitPerimeter=0;entryX=1;entryY=0.98;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Possible improvement in supply reliability">
+          <mxGeometry x="0.00" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-6" edge="1" parent="1" source="merger-vertical-coord-bottler" target="merger-final-markup" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.02;exitY=1;exitPerimeter=0;entryX=1;entryY=0.6;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Possible elimination of the wholesale markup">
+          <mxGeometry x="-0.20" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="merger-vertical-cross-7" edge="1" parent="1" source="merger-vertical-coord-bottler" target="merger-eff-innovation" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=0.25;exitY=1;exitPerimeter=0;entryX=1;entryY=0.1;entryPerimeter=0;fontSize=11;fontColor=#24292F;labelBackgroundColor=#FFFFFF;strokeColor=#52657A;strokeWidth=2;endArrow=open;endFill=0;" value="Possible bottle or process innovation">
+          <mxGeometry x="0.20" relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="zVY9a7YWEa_zny970BPZ-5" edge="1" parent="1" source="zVY9a7YWEa_zny970BPZ-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zVY9a7YWEa_zny970BPZ-4" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
