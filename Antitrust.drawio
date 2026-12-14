@@ -2760,11 +2760,6 @@
         <mxCell id="merger-link-rebut-entry" edge="1" parent="1" source="merger-final-rebut" style="edgeStyle=none;rounded=0;html=1;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="merger-final-entry" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="merger-link-eff-result" edge="1" parent="1" source="merger-final-rebut" style="edgeStyle=none;rounded=0;html=1;dashed=0;entryX=0;entryY=0.5;entryPerimeter=0;" target="merger-final-result" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="20160" y="3751.25" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="merger-link-foreclose-input" edge="1" parent="1" source="merger-final-vertical" style="edgeStyle=none;rounded=0;html=1;dashed=0;entryX=1;entryY=0.5;entryPerimeter=0;" target="merger-final-input" value="">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="21882.5" y="1851.25" as="sourcePoint" />
@@ -2835,6 +2830,9 @@
         <mxCell id="9OdJfbRxrPWhDyjsQn5p-3" edge="1" parent="1" source="merger-final-rebut" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="merger-final-recipe">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="qYWBuWq8lGiM6akVbNN1-1" edge="1" parent="1" source="merger-final-rebut" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="merger-final-result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="merger-final-rebut" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Merger Efficiencies&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Here, [&lt;b&gt;Firm&lt;/b&gt;] attempts to offer a merger efficiencies for [&lt;b&gt;efficiencies&lt;/b&gt;].&amp;nbsp;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0;&quot;&gt;&lt;br&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="185" width="480" x="20892.5" y="3118.75" as="geometry" />
         </mxCell>
@@ -2854,7 +2852,7 @@
           <mxGeometry height="203" width="470" x="22510" y="1890" as="geometry" />
         </mxCell>
         <mxCell id="merger-final-result" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;" value="&lt;p style=&quot;text-align:center;margin:4px 7px 0;&quot;&gt;&lt;b&gt;Conclusion under § 7&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;div style=&quot;margin:0 8px;&quot;&gt;&lt;p style=&quot;margin:0;&quot;&gt;Section 7 reaches probable competitive harm in its incipiency.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Section 7 of the Clayton Act, 15 U.S.C. § 18, prohibits direct or indirect acquisitions where the effect of the acquisition may be substantially to lessen competition or tend to create a monopoly in any line of commerce.&lt;/p&gt;&lt;p style=&quot;margin:7px 0 0;&quot;&gt;Here, [&lt;b&gt;horizontal or vertical&lt;/b&gt;] merger of [&lt;b&gt;Firms&lt;/b&gt;] [&lt;b&gt;would/ would not&lt;/b&gt;] substantially to lessen competition&lt;b&gt;&amp;nbsp;&lt;/b&gt;in [&lt;b&gt;market&lt;/b&gt;] given [&lt;b&gt;entry, rebuttal evidence, or verified efficiencies&lt;/b&gt;].&amp;nbsp;&lt;/p&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="170" width="530" x="20757.5" y="4226.25" as="geometry" />
+          <mxGeometry height="170" width="530" x="20815" y="4230" as="geometry" />
         </mxCell>
         <mxCell id="J807phnEOdOK_gzwqk6K-1" edge="1" parent="1" source="uK7mRwf0WWwfjEsV46HP-10" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="uK7mRwf0WWwfjEsV46HP-39">
           <mxGeometry relative="1" as="geometry" />
