@@ -94,4 +94,250 @@
       </root>
     </mxGraphModel>
   </diagram>
+  <diagram name="Chambers v2" id="Chambers-v2-JD831">
+    <mxGraphModel dx="1820" dy="1560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1820" pageHeight="1560" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2-source-to-search" edge="1" parent="1" source="v2-source" target="v2-search" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-create-to-audit" edge="1" parent="1" source="v2-create" target="v2-audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-audit-to-library" edge="1" parent="1" source="v2-audit" target="v2-library" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-search-to-judge" edge="1" parent="1" source="v2-search" target="v2-judge" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="300" />
+              <mxPoint x="200" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-judge-to-records" edge="1" parent="1" source="v2-judge" target="v2-records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="470" />
+              <mxPoint x="710" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-search-to-case" edge="1" parent="1" source="v2-search" target="v2-case" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="300" />
+              <mxPoint x="540" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-case-to-records" edge="1" parent="1" source="v2-case" target="v2-records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="470" />
+              <mxPoint x="710" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-search-to-framework" edge="1" parent="1" source="v2-search" target="v2-framework" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="300" />
+              <mxPoint x="880" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-framework-to-records" edge="1" parent="1" source="v2-framework" target="v2-records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="470" />
+              <mxPoint x="710" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-search-to-jurisdiction" edge="1" parent="1" source="v2-search" target="v2-jurisdiction" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="300" />
+              <mxPoint x="1220" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-jurisdiction-to-records" edge="1" parent="1" source="v2-jurisdiction" target="v2-records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1220" y="470" />
+              <mxPoint x="710" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-records-to-general" edge="1" parent="1" source="v2-records" target="v2-general" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-records-to-match" edge="1" parent="1" source="v2-records" target="v2-match" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-library-to-match" edge="1" parent="1" source="v2-library" target="v2-match" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1580" y="737.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-match-to-integrate" edge="1" parent="1" source="v2-match" target="v2-integrate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-integrate-to-review" edge="1" parent="1" source="v2-integrate" target="v2-review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-review-to-integrate" edge="1" parent="1" source="v2-review" target="v2-integrate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-review-to-audit" edge="1" parent="1" source="v2-review" target="v2-audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=5 4;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1790" y="900" />
+              <mxPoint x="1790" y="222.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-integrate-to-facts" edge="1" parent="1" source="v2-integrate" target="v2-facts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="985" />
+              <mxPoint x="370" y="985" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-facts-to-clusters" edge="1" parent="1" source="v2-facts" target="v2-clusters" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="1160" />
+              <mxPoint x="710" y="1160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-integrate-to-treatment" edge="1" parent="1" source="v2-integrate" target="v2-treatment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-treatment-to-clusters" edge="1" parent="1" source="v2-treatment" target="v2-clusters" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-integrate-to-outcome" edge="1" parent="1" source="v2-integrate" target="v2-outcome" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="985" />
+              <mxPoint x="1050" y="985" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-outcome-to-clusters" edge="1" parent="1" source="v2-outcome" target="v2-clusters" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="1160" />
+              <mxPoint x="710" y="1160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-general-to-judgeStats" edge="1" parent="1" source="v2-general" target="v2-judgeStats" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-clusters-to-judgeStats" edge="1" parent="1" source="v2-clusters" target="v2-judgeStats" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="1345" />
+              <mxPoint x="200" y="1345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-clusters-to-frameworkStats" edge="1" parent="1" source="v2-clusters" target="v2-frameworkStats" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-clusters-to-courtStats" edge="1" parent="1" source="v2-clusters" target="v2-courtStats" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="1345" />
+              <mxPoint x="1130" y="1345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v2-clusters-to-client" edge="1" parent="1" source="v2-clusters" target="v2-client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-client-to-comparison" edge="1" parent="1" source="v2-client" target="v2-comparison" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-source" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;CourtListener case information&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Find cases, opinions and orders on CourtListener. Chambers provides analytics and links readers to the original records.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="490" y="35" width="440" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-create" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Framework creation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;A Chambers attorney describes a legal concept. AI drafts a tree of legal questions and the logic connecting them.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1415" y="35" width="330" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-search" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Case filter / search&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Choose a search method, check relevance and send the results through the same process for identifying cases and decisions.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="490" y="175" width="440" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-audit" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Framework auditing&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;An attorney checks the authorities, legal requirements and AND/OR logic, edits the draft and approves it for publication.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1415" y="175" width="330" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-judge" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;By judge&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Find decisions by a judge. Verify who issued each ruling before counting it in that judge’s statistics.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="45" y="330" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-case" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;By case&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Find a case by name or docket. If no framework fits, ask the user to suggest one and flag the mismatch.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="385" y="330" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-framework" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;By framework&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Search for decisions addressing a legal concept. Confirm that the court applied the relevant legal test.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="725" y="330" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-jurisdiction" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;By jurisdiction&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Select a court or jurisdiction. Collect relevant decisions across its judges and retain the court for filtering.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1065" y="330" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-library" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Published frameworks&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Publish the approved version with its authorities and scope. Keep earlier versions linked to the decisions reviewed under them.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1415" y="330" width="330" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-records" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Case and decision records&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Keep the case name, court, judge, date and CourtListener links. Check the docket ID and opinion or document ID before downloading. Reuse matching records, verify duplicate copies and retain only the evidence needed for analytics.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="470" y="505" width="480" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-general" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;General judge information&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Check all cases, even without a framework match. Use verified dates and motion results. Track how cases were selected and flag gaps.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="45" y="505" width="310" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-match" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Framework matching&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Check which legal tests the court applied to each claim. One decision can match several published frameworks. Send uncertain matches for review.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="470" y="690" width="480" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-integrate" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Case integration&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Create a separate record for each decision, claim, framework version and legal question. Include the procedural stage and remedy. Link facts to the questions they bear on.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="470" y="845" width="480" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-review" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Case integration mismatch&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;If the match is uncertain or an element lacks support, an attorney can correct the mapping, record a gap or propose a framework revision.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1040" y="845" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-facts" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Facts and sources&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Save each relevant fact once with an exact excerpt, page or paragraph, source ID and text hash. Reuse the fact across applicable questions.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="215" y="1020" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-treatment" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Judicial treatment&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Did the judge treat this fact as supporting or undermining the requirement? Cite the reasoning. Flag context alone or unclear treatment.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="555" y="1020" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-outcome" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Outcome by legal question&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Did the court find this requirement met for this claim? Record yes, no, mixed, not reached or unknown. Track the motion result separately.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="895" y="1020" width="310" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-clusters" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=light-dark(#a20025, #b51a00);fontColor=#ffffff;strokeColor=#6F0000;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Framework fact clustering&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Group facts by similarity within a framework version and legal question. Link each ruling’s treatment and outcome after grouping. Filter shared clusters by judge or jurisdiction. Distinguish draft clusters from reviewed patterns.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="470" y="1190" width="480" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-client" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Client case fact matching&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;A firm user enters facts or uploads a document. Map the client’s facts to legal questions and compare them with existing clusters. Keep client facts private and exclude them from historical counts.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1400" y="1190" width="360" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-judgeStats" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Judge analytics&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Show the judge’s general statistics and filter framework results to that judge’s rulings. Compare treatment and issue outcomes with other judges at the same procedural stage.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="45" y="1380" width="310" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-frameworkStats" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Framework analytics&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;How often does a fact appear? When it appears, how often did the court find this requirement satisfied? Show distinct case counts, rulings that decided the issue, sample sizes and links to the sources.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="510" y="1380" width="400" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-courtStats" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Jurisdiction analytics&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Compare the same patterns across courts. Show the judges, cases and rulings covered, and separate procedural stages. Count each eligible ruling once per question.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="965" y="1380" width="330" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="v2-comparison" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;fontSize=14;" value="&lt;p style=&quot;text-align: center; margin: 5px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;&lt;b&gt;Client comparison by judge and jurisdiction&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px 10px;&quot;&gt;Compare the same client facts across judges and courts. Show similar decisions, helpful and adverse reasoning, missing support and coverage. Link to CourtListener so the user can read each decision.&lt;/p&gt;" vertex="1">
+          <mxGeometry x="1400" y="1380" width="360" height="135" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
 </mxfile>
