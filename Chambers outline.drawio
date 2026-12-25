@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="5oX4IbsdBZNjpmDAnUIA">
+    <mxGraphModel dx="2042" dy="665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-3" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-1" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Courtlistner Case information&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;This is the entry point for cases from courtlistner.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="370" x="110" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-5" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-13" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-15" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-2" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Case Filter/ search&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;This is the algorithm we use to search for cases and make sure they are relevant to the entry reference. There are four ways we can search for cases.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="370" x="110" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-7" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-4" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-11" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-4" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;By Judge&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;We take one judge and analyze any case they have adjudicated. If a framework is found we also match the case to the framework.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="80" width="310" x="-260" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-9" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-6" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;framework matching&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;We match a framework to a case, make sure they are applying the same legal framework we have outlined.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="160" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-24" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-8" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Case integration&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Our main algorithm that integrates case information into the framework facts/ examples etc.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="130" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-10" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#e51400;strokeColor=#B20000;fontColor=#ffffff;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;General Judge information&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;For all cases, framework found or not, we pull dismissal or not outcome etc. all of the general stats and fill it in for that judge.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="-410" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-17" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-12" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-12" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;By framework&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;We take one framework and search for cases around that framework. We fill in the nodes with the cases found, and making sure to note the judge.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="330" x="520" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-16" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-14" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-14" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;By Case&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;User searches for a specific case, the algorithm will then try to categorize it in an existing legal framework, if not it prompts the user to select a framework and notes any mismatches.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="100" width="320" x="110" y="655" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-21" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-18" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;framework creation&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;To start the backend lawyer users are prompted for a topic where they can explain the legal concept. AI will attempt to create legal frameworks using the boolean logic trees.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="1020" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-22" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-20" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;framework auditing&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Once they are created by AI a lawyer will be shown the draft they will edit and make sure that it&#39;s accurate, editing when needed. Then will publish.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="630" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="zOrkZWV-8Cig9Qey_Mfm-23" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Case integration Mismatch&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;If a case can not be filled into a mandatory element then it is flagged for review, the lawyer backend user is then prompted to fill in the missing fact, or fix the framework.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="510" y="1110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
