@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="5oX4IbsdBZNjpmDAnUIA">
-    <mxGraphModel dx="2042" dy="665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1843" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -40,6 +40,9 @@
         <mxCell id="zOrkZWV-8Cig9Qey_Mfm-24" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="zOrkZWV-8Cig9Qey_Mfm-23" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-2" edge="1" parent="1" source="zOrkZWV-8Cig9Qey_Mfm-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="KeP-LEjiMl5PUX1Zhbm3-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="zOrkZWV-8Cig9Qey_Mfm-8" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Case integration&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;Our main algorithm that integrates case information into the framework facts/ examples etc.&amp;nbsp;&lt;/p&gt;" vertex="1">
           <mxGeometry height="90" width="310" x="130" y="1090" as="geometry" />
         </mxCell>
@@ -72,6 +75,21 @@
         </mxCell>
         <mxCell id="zOrkZWV-8Cig9Qey_Mfm-23" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Case integration Mismatch&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;If a case can not be filled into a mandatory element then it is flagged for review, the lawyer backend user is then prompted to fill in the missing fact, or fix the framework.&lt;/p&gt;" vertex="1">
           <mxGeometry height="90" width="310" x="510" y="1110" as="geometry" />
+        </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-4" edge="1" parent="1" source="KeP-LEjiMl5PUX1Zhbm3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="KeP-LEjiMl5PUX1Zhbm3-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-6" edge="1" parent="1" source="KeP-LEjiMl5PUX1Zhbm3-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=gap;labelPadding=0 4;" target="KeP-LEjiMl5PUX1Zhbm3-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-1" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=light-dark(#a20025, #b51a00);fontColor=#ffffff;strokeColor=#6F0000;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Framework fact clustering&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;once data is filled into the frameworks they are clustered. Once clustered the clusters need to be filterable a few ways, which can be determined.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="90" width="310" x="60" y="1260" as="geometry" />
+        </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-3" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Framework analytics&amp;nbsp;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;a firm user should be able to look at a specific framework and query it for specific percentages and other information. (how often does this fact satisfy this element. How many times has this been shown in court) etc. This will include all cases.&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="120" width="320" x="-200" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="KeP-LEjiMl5PUX1Zhbm3-5" parent="1" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;p style=&quot;text-align: center; margin: 4px 0px 0px; text-decoration-color: currentcolor;&quot;&gt;Judge &lt;span style=&quot;text-align: left;&quot;&gt;analytics&lt;/span&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:8px;&quot;&gt;A firm user should be able to pull up a specific judge and query for analytics for this specific judge. This includes the general statistics. As well as a judge + framework combination. This will take a framework and filter all the cases by that judge. How should this work with clustering, keep current cluster, or generate new judge + framework clusters?&amp;nbsp;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="130" width="310" x="260" y="1440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
